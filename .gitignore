@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production/Build
+.next/
+dist/
+build/
+.cache/
+.vercel
+
+# Environment/Secrets
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+.env.staging
+*.env
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Medusa specific
+backend/data/
+backend/uploads/

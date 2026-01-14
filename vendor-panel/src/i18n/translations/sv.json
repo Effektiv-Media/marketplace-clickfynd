@@ -1,0 +1,3006 @@
+{
+  "$schema": "./$schema.json",
+  "general": {
+    "ascending": "Stigande",
+    "descending": "Nedåtgående",
+    "add": "Lägg till",
+    "start": "Start",
+    "end": "Slut",
+    "open": "Öppna",
+    "close": "Nära",
+    "apply": "Tillämpa",
+    "range": "Räckvidd",
+    "search": "Sök",
+    "of": "av",
+    "results": "resultat",
+    "pages": "sidor",
+    "next": "Nästa",
+    "prev": "Före",
+    "is": "är",
+    "timeline": "Tidslinje",
+    "success": "Framgång",
+    "warning": "Varning",
+    "tip": "Tips",
+    "error": "Fel",
+    "select": "Välj",
+    "selected": "Utvalda",
+    "enabled": "Aktiverad",
+    "disabled": "Inaktiverad",
+    "expired": "Utgått",
+    "active": "Aktiv",
+    "revoked": "Återkallad",
+    "new": "Ny",
+    "modified": "Modifierad",
+    "added": "Tillagd",
+    "removed": "Borttagen",
+    "admin": "Administratör",
+    "store": "Butik",
+    "details": "Detaljer",
+    "items_one": "{{count}} objekt",
+    "items_other": "{{count}} föremål",
+    "countSelected": "{{count}} vald",
+    "countOfTotalSelected": "{{count}} av {{total}} vald",
+    "plusCount": "+ {{count}}",
+    "plusCountMore": "+ {{count}} mer",
+    "areYouSure": "Är du säker?",
+    "noRecordsFound": "Inga uppgifter hittades",
+    "typeToConfirm": "Vänligen skriv {val} för att bekräfta:",
+    "noResultsTitle": "Inga resultat",
+    "noResultsMessage": "Försök att ändra filter eller sökfråga",
+    "noSearchResults": "Inga sökresultat",
+    "noSearchResultsFor": "Inga sökresultat för <0>'{{query}}'</0>",
+    "noRecordsTitle": "Inga uppgifter",
+    "noRecordsMessage": "Det finns inga uppgifter som visar",
+    "unsavedChangesTitle": "Är du säker på att du vill lämna det här formuläret?",
+    "unsavedChangesDescription": "Du har osparade ändringar som går förlorade om du lämnar formuläret.",
+    "includesTaxTooltip": "Priserna i denna kolumn är inklusive skatt.",
+    "excludesTaxTooltip": "Priserna i denna kolumn är exklusive moms.",
+    "noMoreData": "Inga fler uppgifter"
+  },
+  "json": {
+    "header": "JSON",
+    "numberOfKeys_one": "{{count}} nyckel",
+    "numberOfKeys_other": "{{count}} nycklar",
+    "drawer": {
+      "header_one": "JSON <0>- {{count}} nyckel</0>",
+      "header_other": "JSON <0>- {{count}} nycklar</0>",
+      "description": "Visa JSON-data för det här objektet."
+    }
+  },
+  "metadata": {
+    "header": "Metadata",
+    "numberOfKeys_one": "{{count}} nyckel",
+    "numberOfKeys_other": "{{count}} nycklar",
+    "edit": {
+      "header": "Redigera metadata",
+      "description": "Redigera metadata för det här objektet.",
+      "successToast": "Metadata uppdaterades framgångsrikt.",
+      "actions": {
+        "insertRowAbove": "Infoga raden ovan",
+        "insertRowBelow": "Infoga raden nedan",
+        "deleteRow": "Radera rad"
+      },
+      "labels": {
+        "key": "Nyckel",
+        "value": "Värde"
+      },
+      "complexRow": {
+        "label": "Vissa rader är inaktiverade",
+        "description": "Det här objektet innehåller metadata som inte är primära, t.ex. matriser eller objekt, som inte kan redigeras här. Om du vill redigera de inaktiverade raderna använder du API:et direkt.",
+        "tooltip": "Denna rad är inaktiverad eftersom den innehåller icke-primära uppgifter."
+      }
+    }
+  },
+  "validation": {
+    "mustBeInt": "Värdet måste vara ett heltal.",
+    "mustBePositive": "Värdet måste vara ett positivt tal."
+  },
+  "actions": {
+    "save": "Spara",
+    "saveAsDraft": "Spara som utkast",
+    "copy": "Kopia",
+    "copied": "Kopierad",
+    "duplicate": "Duplicera",
+    "publish": "Publicera",
+    "create": "Skapa",
+    "delete": "Radera",
+    "remove": "Ta bort",
+    "revoke": "Återkalla",
+    "cancel": "Avbryt",
+    "forceConfirm": "Tvinga fram bekräftelse",
+    "continueEdit": "Fortsätt redigera",
+    "enable": "Aktivera",
+    "disable": "Avaktivera",
+    "undo": "Ångra",
+    "complete": "Komplett",
+    "viewDetails": "Visa detaljer",
+    "back": "Tillbaka",
+    "close": "Nära",
+    "showMore": "Visa mer",
+    "continue": "Fortsätt",
+    "continueWithEmail": "Fortsätt med e-post",
+    "idCopiedToClipboard": "ID kopierat till urklipp",
+    "addReason": "Lägg till orsak",
+    "addNote": "Lägg till not",
+    "reset": "Återställning",
+    "confirm": "Bekräfta",
+    "edit": "Redigera",
+    "addItems": "Lägg till artiklar",
+    "download": "Nedladdningar",
+    "clear": "Klar",
+    "clearAll": "Rensa alla",
+    "apply": "Tillämpa",
+    "add": "Lägg till",
+    "select": "Välj",
+    "browse": "Bläddra",
+    "logout": "Logga ut",
+    "hide": "Göm dig",
+    "export": "Export",
+    "import": "Import",
+    "cannotUndo": "Denna åtgärd kan inte ångras"
+  },
+  "operators": {
+    "in": "I"
+  },
+  "app": {
+    "search": {
+      "label": "Sök",
+      "title": "Sök",
+      "description": "Sök i hela din butik, inklusive order, produkter, kunder och mycket mer.",
+      "allAreas": "Alla områden",
+      "navigation": "Navigering",
+      "openResult": "Öppet resultat",
+      "showMore": "Visa mer",
+      "placeholder": "Hoppa till eller hitta vad som helst...",
+      "noResultsTitle": "Inga resultat hittades",
+      "noResultsMessage": "Vi kunde inte hitta något som motsvarade din sökning.",
+      "emptySearchTitle": "Skriv för att söka",
+      "emptySearchMessage": "Ange ett nyckelord eller en fras som du vill utforska.",
+      "loadMore": "Ladda {{count}} mer",
+      "groups": {
+        "all": "Alla områden",
+        "customer": "Kunder",
+        "customerGroup": "Kundgrupper",
+        "product": "Produkter",
+        "productVariant": "Produktvarianter",
+        "inventory": "Inventarieförteckning",
+        "reservation": "Bokningar",
+        "category": "Kategorier",
+        "collection": "Samlingar",
+        "order": "Beställningar",
+        "promotion": "Kampanjer",
+        "campaign": "Kampanjer",
+        "priceList": "Prislistor",
+        "user": "Användare",
+        "region": "Regioner",
+        "taxRegion": "Skatteregioner",
+        "returnReason": "Skäl för återlämnande",
+        "salesChannel": "Försäljningskanaler",
+        "productType": "Produkttyper",
+        "productTag": "Produkt Taggar",
+        "location": "Platser",
+        "shippingProfile": "Profiler för sjöfart",
+        "publishableApiKey": "Publicerbara API-nycklar",
+        "secretApiKey": "Hemliga API-nycklar",
+        "command": "Kommandon",
+        "navigation": "Navigering"
+      }
+    },
+    "keyboardShortcuts": {
+      "pageShortcut": "Hoppa till",
+      "settingShortcut": "Inställningar",
+      "commandShortcut": "Kommandon",
+      "then": "då",
+      "navigation": {
+        "goToOrders": "Beställningar",
+        "goToProducts": "Produkter",
+        "goToCollections": "Samlingar",
+        "goToCategories": "Kategorier",
+        "goToCustomers": "Kunder",
+        "goToCustomerGroups": "Kundgrupper",
+        "goToInventory": "Inventarieförteckning",
+        "goToReservations": "Bokningar",
+        "goToPriceLists": "Prislistor",
+        "goToPromotions": "Kampanjer",
+        "goToCampaigns": "Kampanjer"
+      },
+      "settings": {
+        "goToSettings": "Inställningar",
+        "goToStore": "Butik",
+        "goToUsers": "Användare",
+        "goToRegions": "Regioner",
+        "goToTaxRegions": "Skatteregioner",
+        "goToSalesChannels": "Försäljningskanaler",
+        "goToProductTypes": "Produkttyper",
+        "goToLocations": "Platser",
+        "goToPublishableApiKeys": "Publicerbara API-nycklar",
+        "goToSecretApiKeys": "Hemliga API-nycklar",
+        "goToWorkflows": "Arbetsflöden",
+        "goToProfile": "Profil",
+        "goToReturnReasons": "Skäl för återlämnande"
+      }
+    },
+    "menus": {
+      "user": {
+        "documentation": "Dokumentation",
+        "changelog": "Changelog",
+        "shortcuts": "Genvägar",
+        "profileSettings": "Profilinställningar",
+        "theme": {
+          "label": "Tema",
+          "dark": "Mörk",
+          "light": "Ljus",
+          "system": "System"
+        }
+      },
+      "store": {
+        "label": "Butik",
+        "storeSettings": "Lagra inställningar"
+      },
+      "actions": {
+        "logout": "Logga ut"
+      }
+    },
+    "nav": {
+      "accessibility": {
+        "title": "Navigering",
+        "description": "Navigationsmeny för instrumentpanelen."
+      },
+      "common": {
+        "extensions": "Tillägg"
+      },
+      "main": {
+        "store": "Butik",
+        "storeSettings": "Lagra inställningar"
+      },
+      "settings": {
+        "header": "Inställningar",
+        "general": "Allmänt",
+        "developer": "Utvecklare",
+        "myAccount": "Mitt konto"
+      }
+    }
+  },
+  "dataGrid": {
+    "columns": {
+      "view": "Utsikt",
+      "resetToDefault": "Återställ till standard",
+      "disabled": "Det går inte att ändra vilka kolumner som ska vara synliga."
+    },
+    "shortcuts": {
+      "label": "Genvägar",
+      "commands": {
+        "undo": "Ångra",
+        "redo": "Redo",
+        "copy": "Kopia",
+        "paste": "Klistra in",
+        "edit": "Redigera",
+        "delete": "Radera",
+        "clear": "Klar",
+        "moveUp": "Flytta upp",
+        "moveDown": "Flytta ner",
+        "moveLeft": "Flytta till vänster",
+        "moveRight": "Flytta höger",
+        "moveTop": "Flytta till toppen",
+        "moveBottom": "Flytta till botten",
+        "selectDown": "Välj nedåt",
+        "selectUp": "Välj upp",
+        "selectColumnDown": "Välj kolumn nedåt",
+        "selectColumnUp": "Välj kolumn upp",
+        "focusToolbar": "Fokusera verktygsfältet",
+        "focusCancel": "Fokus Avbryt"
+      }
+    },
+    "errors": {
+      "fixError": "Åtgärda fel",
+      "count_one": "{{count}} fel",
+      "count_other": "{{count}} fel"
+    }
+  },
+  "filters": {
+    "sortLabel": "Sortera",
+    "filterLabel": "Filter",
+    "searchLabel": "Sök",
+    "date": {
+      "today": "I dag",
+      "lastSevenDays": "Senaste 7 dagarna",
+      "lastThirtyDays": "Senaste 30 dagarna",
+      "lastNinetyDays": "Senaste 90 dagarna",
+      "lastTwelveMonths": "Senaste 12 månaderna",
+      "custom": "Anpassad",
+      "from": "Från",
+      "to": "Till",
+      "starting": "Startar",
+      "ending": "Avslutning"
+    },
+    "compare": {
+      "lessThan": "Mindre än",
+      "greaterThan": "Större än",
+      "exact": "Exakt",
+      "range": "Räckvidd",
+      "lessThanLabel": "mindre än {{value}}",
+      "greaterThanLabel": "större än {{value}}",
+      "andLabel": "och"
+    },
+    "sorting": {
+      "alphabeticallyAsc": "A till Ö",
+      "alphabeticallyDesc": "Z till A",
+      "dateAsc": "Nyast först",
+      "dateDesc": "Äldst först"
+    },
+    "radio": {
+      "yes": "Ja",
+      "no": "Nej",
+      "true": "Sant",
+      "false": "Falsk"
+    },
+    "addFilter": "Lägg till filter"
+  },
+  "errorBoundary": {
+    "badRequestTitle": "400 - Felaktig begäran",
+    "badRequestMessage": "Begäran kunde inte förstås av servern på grund av felaktig syntax.",
+    "notFoundTitle": "404 - Det finns ingen sida på den här adressen",
+    "notFoundMessage": "Kontrollera webbadressen och försök igen, eller använd sökfältet för att hitta det du letar efter.",
+    "internalServerErrorTitle": "500 - Internt serverfel",
+    "internalServerErrorMessage": "Ett oväntat fel inträffade på servern. Vänligen försök igen senare.",
+    "defaultTitle": "Ett fel inträffade",
+    "defaultMessage": "Ett oväntat fel inträffade vid rendering av denna sida.",
+    "noMatchMessage": "Den sida du söker finns inte.",
+    "backToDashboard": "Tillbaka till instrumentpanelen"
+  },
+  "addresses": {
+    "shippingAddress": {
+      "header": "Leveransadress",
+      "editHeader": "Ändra leveransadress",
+      "editLabel": "Leveransadress",
+      "label": "Leveransadress"
+    },
+    "billingAddress": {
+      "header": "Faktureringsadress",
+      "editHeader": "Redigera faktureringsadress",
+      "editLabel": "Faktureringsadress",
+      "label": "Faktureringsadress",
+      "sameAsShipping": "Samma som leveransadress"
+    },
+    "contactHeading": "Kontakt",
+    "locationHeading": "Plats"
+  },
+  "email": {
+    "editHeader": "Redigera e-post",
+    "editLabel": "E-post",
+    "label": "E-post"
+  },
+  "transferOwnership": {
+    "header": "Överlåtelse av äganderätt",
+    "label": "Överlåtelse av äganderätt",
+    "details": {
+      "order": "Beställningsinformation",
+      "draft": "Utkast till detaljer"
+    },
+    "currentOwner": {
+      "label": "Nuvarande ägare",
+      "hint": "Den nuvarande ägaren av ordern."
+    },
+    "newOwner": {
+      "label": "Ny ägare",
+      "hint": "Den nya ägaren som ordern ska överföras till."
+    },
+    "validation": {
+      "mustBeDifferent": "Den nya ägaren måste vara en annan än den nuvarande ägaren.",
+      "required": "Ny ägare krävs."
+    }
+  },
+  "sales_channels": {
+    "availableIn": "Tillgänglig i <0>{{x}}</0> av <1>{{y}}</1> försäljningskanaler"
+  },
+  "products": {
+    "domain": "Produkter",
+    "list": {
+      "noRecordsTitle": "Inga produkter ännu",
+      "noRecordsMessage": "Skapa produkter som du kan börja sälja på marknadsplatsen"
+    },
+    "edit": {
+      "header": "Redigera produkt",
+      "description": "Redigera produktinformationen.",
+      "successToast": "Produkt {{title}} uppdaterades framgångsrikt."
+    },
+    "create": {
+      "title": "Skapa produkt",
+      "description": "Skapa en ny produkt.",
+      "header": "Allmänt",
+      "tabs": {
+        "details": "Detaljer",
+        "organize": "Organisera",
+        "variants": "Varianter",
+        "inventory": "Inventariekit"
+      },
+      "errors": {
+        "variants": "Vänligen välj minst en variant.",
+        "options": "Skapa minst ett alternativ.",
+        "uniqueSku": "SKU måste vara unik."
+      },
+      "inventory": {
+        "heading": "Inventariekit",
+        "label": "Lägg till inventarier i variantens inventariesats.",
+        "itemPlaceholder": "Välj inventarieobjekt",
+        "quantityPlaceholder": "Hur många av dessa behövs för satsen?"
+      },
+      "variants": {
+        "header": "Varianter",
+        "subHeadingTitle": "Ja, detta är en produkt med varianter",
+        "subHeadingDescription": "När du avmarkerar skapar vi en standardvariant åt dig",
+        "optionTitle": {
+          "placeholder": "Storlek"
+        },
+        "optionValues": {
+          "placeholder": "Liten, Medium, Stor"
+        },
+        "productVariants": {
+          "label": "Produktvarianter",
+          "hint": "Denna rangordning kommer att påverka varianternas ordning i din butik.",
+          "alert": "Lägg till alternativ för att skapa varianter.",
+          "tip": "Varianter som inte är markerade kommer inte att skapas. Du kan alltid skapa och redigera varianter i efterhand, men den här listan passar varianterna i dina produktalternativ."
+        },
+        "productOptions": {
+          "label": "Produktalternativ",
+          "hint": "Definiera alternativen för produkten, t.ex. färg, storlek etc."
+        }
+      },
+      "successToast": "Produkt {{title}} skapades framgångsrikt."
+    },
+    "export": {
+      "header": "Exportera produktlista",
+      "description": "Exportera produktlistan till en CSV-fil.",
+      "success": {
+        "title": "Vi bearbetar din export",
+        "description": "Exporten av data kan ta några minuter. Vi meddelar dig när vi är klara."
+      },
+      "filters": {
+        "title": "Filter",
+        "description": "Använd filter i tabellöversikten för att justera den här vyn"
+      },
+      "columns": {
+        "title": "Kolumner",
+        "description": "Anpassa den exporterade datan för att uppfylla specifika behov"
+      }
+    },
+    "import": {
+      "header": "Importera produktlista",
+      "uploadLabel": "Importera produkter",
+      "uploadHint": "Dra och släpp en CSV-fil eller klicka för att ladda upp",
+      "description": "Importera produkter genom att tillhandahålla en CSV-fil i ett fördefinierat format",
+      "template": {
+        "title": "Är du osäker på hur du ska lägga upp din lista?",
+        "description": "Ladda ner mallen nedan för att säkerställa att du följer rätt format."
+      },
+      "upload": {
+        "title": "Ladda upp en CSV-fil",
+        "description": "Genom import kan du lägga till eller uppdatera produkter. För att uppdatera befintliga produkter måste du använda det befintliga handtaget och ID:t. För att uppdatera befintliga varianter måste du använda det befintliga ID:t. Du kommer att bli ombedd att bekräfta innan vi importerar produkter.",
+        "preprocessing": "Förbehandling...",
+        "productsToCreate": "Produkter kommer att skapas",
+        "productsToUpdate": "Produkterna kommer att uppdateras"
+      },
+      "success": {
+        "title": "Vi bearbetar din import",
+        "description": "Importering av data kan ta en stund. Vi kommer att meddela dig när vi är klara."
+      }
+    },
+    "deleteWarning": "Du är på väg att ta bort produkten {{title}}. Denna åtgärd kan inte ångras.",
+    "variants": {
+      "header": "Varianter",
+      "empty": {
+        "heading": "Inga varianter",
+        "description": "Det finns inga varianter att visa."
+      },
+      "filtered": {
+        "heading": "Inga resultat",
+        "description": "Inga varianter matchar de aktuella filterkriterierna."
+      },
+      "editStocksAndPrices": {
+        "header": "Redigera lagernivåer och priser",
+        "description": "Redigera lagernivåer och priser för produktvarianterna.",
+        "successToast": "Lagernivåer och priser uppdaterades framgångsrikt."
+      }
+    },
+    "attributes": "Attribut",
+    "editAttributes": "Redigera attribut",
+    "editOptions": "Redigera alternativ",
+    "editPrices": "Redigera priser",
+    "media": {
+      "label": "Media",
+      "editHint": "Lägg till media till produkten för att visa upp den i din butik.",
+      "makeThumbnail": "Skapa miniatyrbild",
+      "uploadImagesLabel": "Ladda upp bilder",
+      "uploadImagesHint": "Dra och släpp bilder här eller klicka för att ladda upp.",
+      "invalidFileType": "'{{name}}' är inte en filtyp som stöds. Filtyper som stöds är: {{types}}.",
+      "fileTooLarge": "\"{{name}}\" överskrider den maximala filstorleken för {{maxSize}}.",
+      "failedToUpload": "Misslyckades med att ladda upp den tillagda median. Vänligen försök igen.",
+      "deleteWarning_one": "Du är på väg att radera {{count}}-bilden. Denna åtgärd kan inte ångras.",
+      "deleteWarning_other": "Du är på väg att radera {{count}} bilder. Denna åtgärd kan inte ångras.",
+      "deleteWarningWithThumbnail_one": "Du är på väg att ta bort {{count}} bild inklusive miniatyrbilden. Denna åtgärd kan inte ångras.",
+      "deleteWarningWithThumbnail_other": "Du är på väg att ta bort {{count}} bilder inklusive miniatyrbilden. Denna åtgärd kan inte ångras.",
+      "thumbnailTooltip": "Miniatyrbild",
+      "galleryLabel": "Galleri",
+      "downloadImageLabel": "Ladda ner aktuell bild",
+      "deleteImageLabel": "Radera aktuell bild",
+      "emptyState": {
+        "header": "Inga medier ännu",
+        "description": "Lägg till media till produkten för att visa upp den i din butik.",
+        "action": "Lägg till media"
+      },
+      "successToast": "Media uppdaterades framgångsrikt."
+    },
+    "discountableHint": "Om du avmarkerar rutan tillämpas inte rabatter på den här produkten.",
+    "noSalesChannels": "Inte tillgänglig i några försäljningskanaler",
+    "variantCount_one": "{{count}} variant",
+    "variantCount_other": "{{count}} varianter",
+    "deleteVariantWarning": "Du är på väg att ta bort varianten {{title}}. Denna åtgärd kan inte ångras.",
+    "productStatus": {
+      "draft": "Utkast",
+      "published": "Publicerad",
+      "proposed": "Föreslagen",
+      "rejected": "Avvisad"
+    },
+    "fields": {
+      "title": {
+        "label": "Titel",
+        "hint": "Ge din produkt en kort och tydlig titel.<0/>50-60 tecken är den rekommenderade längden för sökmotorer."
+      },
+      "subtitle": {
+        "label": "Undertitel"
+      },
+      "handle": {
+        "label": "Handtag",
+        "tooltip": "Handtaget används för att referera till produkten i din butik. Om det inte anges kommer handtaget att genereras från produkttiteln."
+      },
+      "description": {
+        "label": "Beskrivning",
+        "hint": "Ge din produkt en kort och tydlig beskrivning.<0/>120-160 tecken är den rekommenderade längden för sökmotorer."
+      },
+      "discountable": {
+        "label": "Rabatterbara",
+        "hint": "När den är avmarkerad kommer rabatter inte att tillämpas på denna produkt"
+      },
+      "shipping_profile": {
+        "label": "Profil för sjöfart",
+        "hint": "Anslut produkten till en leveransprofil"
+      },
+      "type": {
+        "label": "Typ"
+      },
+      "collection": {
+        "label": "Samling"
+      },
+      "categories": {
+        "label": "Kategorier"
+      },
+      "tags": {
+        "label": "Etiketter"
+      },
+      "sales_channels": {
+        "label": "Försäljningskanaler",
+        "hint": "Denna produkt kommer endast att vara tillgänglig i standardförsäljningskanalen om den lämnas orörd."
+      },
+      "countryOrigin": {
+        "label": "Ursprungsland"
+      },
+      "material": {
+        "label": "Material"
+      },
+      "width": {
+        "label": "Bredd"
+      },
+      "length": {
+        "label": "Längd"
+      },
+      "height": {
+        "label": "Höjd"
+      },
+      "weight": {
+        "label": "Vikt"
+      },
+      "options": {
+        "label": "Produktalternativ",
+        "hint": "Alternativ används för att definiera produktens färg, storlek etc.",
+        "add": "Lägg till alternativ",
+        "optionTitle": "Alternativets titel",
+        "optionTitlePlaceholder": "Färg",
+        "variations": "Variationer (kommaseparerade)",
+        "variantionsPlaceholder": "Röd, blå, grön"
+      },
+      "variants": {
+        "label": "Produktvarianter",
+        "hint": "Varianter som lämnas omarkerade kommer inte att skapas. Denna rangordning påverkar hur varianterna rangordnas i frontend."
+      },
+      "mid_code": {
+        "label": "Mitt kod"
+      },
+      "hs_code": {
+        "label": "HS-nummer"
+      }
+    },
+    "variant": {
+      "edit": {
+        "header": "Redigera variant",
+        "success": "Produktvariant redigerad framgångsrikt"
+      },
+      "create": {
+        "header": "Detaljer om varianten"
+      },
+      "deleteWarning": "Är du säker på att du vill ta bort den här varianten?",
+      "pricesPagination": "1 - {{current}} av {{total}} priser",
+      "tableItemAvailable": "{{availableCount}} tillgänglig",
+      "tableItem_one": "{{availableCount}} tillgänglig på {{locationCount}} plats",
+      "tableItem_other": "{{availableCount}} tillgänglig på {{locationCount}} platser",
+      "inventory": {
+        "notManaged": "Inte hanterad",
+        "manageItems": "Hantera lagerartiklar",
+        "notManagedDesc": "Lagret hanteras inte för denna variant. Slå på \"Hantera lager\" för att spåra variantens lager.",
+        "manageKit": "Hantera inventarier",
+        "navigateToItem": "Gå till inventarieobjekt",
+        "actions": {
+          "inventoryItems": "Gå till inventarieobjekt",
+          "inventoryKit": "Visa lagerartiklar"
+        },
+        "inventoryKit": "Inventeringssats",
+        "inventoryKitHint": "Består denna variant av flera lagerartiklar?",
+        "validation": {
+          "itemId": "Vänligen välj lagervara.",
+          "quantity": "Kvantitet krävs. Vänligen ange ett positivt tal."
+        },
+        "header": "Lager & inventering",
+        "editItemDetails": "Redigera artikeldetaljer",
+        "manageInventoryLabel": "Hantera inventarier",
+        "manageInventoryHint": "När den är aktiverad ändrar vi lagerkvantiteten åt dig när order och returer skapas.",
+        "allowBackordersLabel": "Tillåt restorder",
+        "allowBackordersHint": "När detta är aktiverat kan kunderna köpa varianten även om det inte finns någon tillgänglig kvantitet.",
+        "toast": {
+          "levelsBatch": "Uppdatering av lagernivåer.",
+          "update": "Lagerposten uppdaterades framgångsrikt.",
+          "updateLevel": "Lagernivån uppdaterades framgångsrikt.",
+          "itemsManageSuccess": "Uppdatering av inventarier har lyckats."
+        }
+      }
+    },
+    "options": {
+      "header": "Alternativ",
+      "edit": {
+        "header": "Redigera alternativ",
+        "successToast": "Alternativ {{title}} uppdaterades framgångsrikt."
+      },
+      "create": {
+        "header": "Skapa alternativ",
+        "successToast": "Alternativ {{title}} skapades framgångsrikt."
+      },
+      "deleteWarning": "Du är på väg att ta bort produktalternativet: {{title}}. Denna åtgärd kan inte ångras."
+    },
+    "organization": {
+      "header": "Organisera",
+      "edit": {
+        "header": "Redigera organisation",
+        "toasts": {
+          "success": "Framgångsrikt uppdaterat organisationen av {{title}}."
+        }
+      }
+    },
+    "stock": {
+      "heading": "Hantera produktlagernivåer och -platser",
+      "description": "Uppdatera lagernivåerna för alla produktvarianter.",
+      "loading": "Vänta lite, det här kan ta en stund...",
+      "tooltips": {
+        "alreadyManaged": "Denna inventariepost är redan redigerbar under {{title}}.",
+        "alreadyManagedWithSku": "Denna inventariepost är redan redigerbar under {{title}} ({{sku}})."
+      }
+    },
+    "shippingProfile": {
+      "header": "Konfiguration för leverans",
+      "edit": {
+        "header": "Konfiguration för leverans",
+        "toasts": {
+          "success": "Framgångsrik uppdatering av leveransprofilen för {{title}}."
+        }
+      },
+      "create": {
+        "errors": {
+          "required": "Fraktprofil krävs"
+        }
+      }
+    },
+    "toasts": {
+      "delete": {
+        "success": {
+          "header": "Produkt raderad",
+          "description": "{{title}} har raderats framgångsrikt."
+        },
+        "error": {
+          "header": "Misslyckades med att ta bort produkten"
+        }
+      }
+    },
+    "bulkDelete": {
+      "title": "Ta bort produkter",
+      "description": "Du är på väg att ta bort {{count}} produkter från katalogen. Denna åtgärd kan inte ångras.",
+      "success": "Framgångsrikt raderat {{count}} produkt(er).",
+      "error": "Misslyckades med att ta bort produkter"
+    }
+  },
+  "collections": {
+    "domain": "Samlingar",
+    "subtitle": "Organisera produkter i samlingar.",
+    "createCollection": "Skapa samling",
+    "createCollectionHint": "Skapa en ny kollektion för att organisera dina produkter.",
+    "createSuccess": "Samling skapad framgångsrikt.",
+    "editCollection": "Edit Collection",
+    "handleTooltip": "Handtaget används för att referera till kollektionen i din butik. Om det inte anges kommer handtaget att genereras från samlingens titel.",
+    "deleteWarning": "Du är på väg att ta bort samlingen {{title}}. Denna åtgärd kan inte ångras.",
+    "removeSingleProductWarning": "Du är på väg att ta bort produkten {{title}} från samlingen. Denna åtgärd kan inte ångras.",
+    "removeProductsWarning_one": "Du är på väg att ta bort {{count}}-produkten från samlingen. Denna åtgärd kan inte ångras.",
+    "removeProductsWarning_other": "Du är på väg att ta bort {{count}} produkter från samlingen. Denna åtgärd kan inte ångras.",
+    "products": {
+      "list": {
+        "noRecordsMessage": "Det finns inga produkter i kollektionen."
+      },
+      "add": {
+        "successToast_one": "Produkten har framgångsrikt lagts till i kollektionen.",
+        "successToast_other": "Produkter har framgångsrikt lagts till i kollektionen."
+      },
+      "remove": {
+        "successToast_one": "Produkten har framgångsrikt tagits bort från kollektionen.",
+        "successToast_other": "Produkterna har framgångsrikt tagits bort från kollektionen."
+      }
+    }
+  },
+  "categories": {
+    "domain": "Kategorier",
+    "subtitle": "Organisera produkter i kategorier och hantera dessa kategoriers rangordning och hierarki.",
+    "create": {
+      "header": "Skapa kategori",
+      "hint": "Skapa en ny kategori för att organisera dina produkter.",
+      "tabs": {
+        "details": "Detaljer",
+        "organize": "Organisera rankning"
+      },
+      "successToast": "Kategori {{name}} skapades framgångsrikt."
+    },
+    "edit": {
+      "header": "Redigera kategori",
+      "description": "Redigera kategorin för att uppdatera dess detaljer.",
+      "successToast": "Kategorin har uppdaterats framgångsrikt."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort kategorin {{name}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Kategori {{name}} har tagits bort."
+    },
+    "products": {
+      "add": {
+        "disabledTooltip": "Produkten finns redan i denna kategori.",
+        "successToast_one": "Lade till produkten {{count}} i kategorin.",
+        "successToast_other": "Lagt till {{count}}-produkter i kategorin."
+      },
+      "remove": {
+        "confirmation_one": "Du är på väg att ta bort {{count}}-produkten från kategorin. Denna åtgärd kan inte ångras.",
+        "confirmation_other": "Du är på väg att ta bort {{count}} produkter från kategorin. Denna åtgärd kan inte ångras.",
+        "successToast_one": "Tog bort {{count}}-produkten från kategorin.",
+        "successToast_other": "Tog bort {{count}}-produkter från kategorin."
+      },
+      "list": {
+        "noRecordsMessage": "Det finns inga produkter i kategorin."
+      }
+    },
+    "organize": {
+      "header": "Organisera",
+      "action": "Redigera rankning"
+    },
+    "fields": {
+      "visibility": {
+        "label": "Synlighet",
+        "internal": "Internt",
+        "public": "Allmänheten"
+      },
+      "status": {
+        "label": "Status",
+        "active": "Aktiv",
+        "inactive": "Inaktiv"
+      },
+      "path": {
+        "label": "Väg",
+        "tooltip": "Visa hela sökvägen för kategorin."
+      },
+      "children": {
+        "label": "Barn och ungdomar"
+      },
+      "new": {
+        "label": "Ny"
+      }
+    }
+  },
+  "inventory": {
+    "domain": "Inventarieförteckning",
+    "subtitle": "Hantera dina lagerartiklar",
+    "reserved": "Reserverad",
+    "available": "Tillgänglig",
+    "locationLevels": "Platser",
+    "associatedVariants": "Associerade varianter",
+    "manageLocations": "Hantera platser",
+    "deleteWarning": "Du är på väg att ta bort ett inventarieobjekt. Denna åtgärd kan inte ångras.",
+    "editItemDetails": "Redigera artikeldetaljer",
+    "create": {
+      "title": "Skapa inventarieobjekt",
+      "details": "Detaljer",
+      "availability": "Tillgänglighet",
+      "locations": "Platser",
+      "attributes": "Attribut",
+      "requiresShipping": "Kräver frakt",
+      "requiresShippingHint": "Kräver lagerartikeln frakt?",
+      "successToast": "Lagerartikeln har skapats framgångsrikt."
+    },
+    "reservation": {
+      "header": "Reservation av {{itemName}}",
+      "editItemDetails": "Redigera bokning",
+      "lineItemId": "Artikel-ID",
+      "orderID": "Order-ID",
+      "description": "Beskrivning",
+      "location": "Plats",
+      "inStockAtLocation": "Finns i lager på denna plats",
+      "availableAtLocation": "Tillgänglig på denna plats",
+      "reservedAtLocation": "Reserverat på denna plats",
+      "reservedAmount": "Reservbelopp",
+      "create": "Skapa reservation",
+      "itemToReserve": "Föremål att reservera",
+      "quantityPlaceholder": "Hur mycket vill du reservera?",
+      "descriptionPlaceholder": "Vilken typ av bokning är detta?",
+      "successToast": "Bokningen har genomförts.",
+      "updateSuccessToast": "Bokningen uppdaterades framgångsrikt.",
+      "deleteSuccessToast": "Bokningen har tagits bort framgångsrikt.",
+      "errors": {
+        "noAvaliableQuantity": "Lagerplatsen har inte tillgänglig kvantitet.",
+        "quantityOutOfRange": "Minsta kvantitet är 1 och största kvantitet är {{max}}."
+      }
+    },
+    "adjustInventory": {
+      "errors": {
+        "stockedQuantity": "Den lagrade kvantiteten kan inte uppdateras till mindre än den reserverade kvantiteten {{quantity}}."
+      }
+    },
+    "toast": {
+      "updateLocations": "Platserna har uppdaterats framgångsrikt.",
+      "updateLevel": "Lagernivån uppdaterades framgångsrikt.",
+      "updateItem": "Lagerposten uppdaterades framgångsrikt."
+    },
+    "stock": {
+      "title": "Uppdatera lagernivåerna",
+      "description": "Uppdatera lagernivåerna för de valda lagerartiklarna.",
+      "action": "Redigera lagernivåer",
+      "placeholder": "Ej aktiverad",
+      "disablePrompt_one": "Du är på väg att inaktivera {{count}} platsnivå. Denna åtgärd kan inte ångras.",
+      "disablePrompt_other": "Du är på väg att inaktivera {{count}} platsnivåer. Denna åtgärd kan inte ångras.",
+      "disabledToggleTooltip": "Kan inte inaktiveras: rensa inkommande och/eller reserverad kvantitet innan inaktivering.",
+      "successToast": "Lagernivåerna uppdaterades framgångsrikt."
+    }
+  },
+  "giftCards": {
+    "domain": "Presentkort",
+    "editGiftCard": "Redigera presentkort",
+    "createGiftCard": "Skapa presentkort",
+    "createGiftCardHint": "Skapa manuellt ett presentkort som kan användas som betalningsmetod i din butik.",
+    "selectRegionFirst": "Välj först en region",
+    "deleteGiftCardWarning": "Du är på väg att ta bort presentkortet {{code}}. Denna åtgärd kan inte ångras.",
+    "balanceHigherThanValue": "Saldot får inte vara högre än det ursprungliga beloppet.",
+    "balanceLowerThanZero": "Saldot får inte vara negativt.",
+    "expiryDateHint": "Länder har olika lagar gällande utgångsdatum för presentkort. Kontrollera lokala bestämmelser innan du anger ett utgångsdatum.",
+    "regionHint": "Om du ändrar presentkortets region ändras också dess valuta, vilket kan påverka dess monetära värde.",
+    "enabledHint": "Ange om presentkortet ska vara aktiverat eller inaktiverat.",
+    "balance": "Balans",
+    "currentBalance": "Aktuellt saldo",
+    "initialBalance": "Initialt saldo",
+    "personalMessage": "Personligt meddelande",
+    "recipient": "Mottagare"
+  },
+  "customers": {
+    "domain": "Kunder",
+    "list": {
+      "noRecordsMessage": "Dina kunder kommer att dyka upp här."
+    },
+    "create": {
+      "header": "Skapa kund",
+      "hint": "Skapa en ny kund och hantera dess uppgifter.",
+      "successToast": "Kund {{email}} skapades framgångsrikt."
+    },
+    "groups": {
+      "label": "Kundgrupper",
+      "remove": "Är du säker på att du vill ta bort kunden från kundgruppen \"{{name}}\"?",
+      "removeMany": "Är du säker på att du vill ha en kund från följande kundgrupper: {{groups}}?",
+      "alreadyAddedTooltip": "Kunden finns redan i den här kundgruppen.",
+      "list": {
+        "noRecordsMessage": "Den här kunden tillhör inte någon grupp."
+      },
+      "add": {
+        "success": "Kund tillagd till: {{groups}}.",
+        "list": {
+          "noRecordsMessage": "Skapa först en kundgrupp."
+        }
+      },
+      "removed": {
+        "success": "Kund borttagen från: {{groups}}.",
+        "list": {
+          "noRecordsMessage": "Skapa först en kundgrupp."
+        }
+      }
+    },
+    "edit": {
+      "header": "Redigera kund",
+      "emailDisabledTooltip": "E-postadressen kan inte ändras för registrerade kunder.",
+      "successToast": "Kund {{email}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "title": "Radera kund",
+      "description": "Du är på väg att ta bort kunden {{email}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Kund {{email}} har framgångsrikt raderats."
+    },
+    "fields": {
+      "guest": "Gäst",
+      "registered": "Registrerad",
+      "groups": "Grupper"
+    },
+    "registered": "Registrerad",
+    "guest": "Gäst",
+    "hasAccount": "Har konto"
+  },
+  "customerGroups": {
+    "domain": "Kundgrupper",
+    "subtitle": "Organisera kunderna i grupper. Grupperna kan ha olika kampanjer och priser.",
+    "list": {
+      "empty": {
+        "heading": "Inga kundgrupper",
+        "description": "Det finns inga kundgrupper att visa."
+      },
+      "filtered": {
+        "heading": "Inga resultat",
+        "description": "Inga kundgrupper matchar de aktuella filterkriterierna."
+      }
+    },
+    "create": {
+      "header": "Skapa kundgrupp",
+      "hint": "Skapa en ny kundgrupp för att segmentera dina kunder.",
+      "successToast": "Kundgruppen {{name}} har skapats."
+    },
+    "edit": {
+      "header": "Redigera kundgrupp",
+      "successToast": "Kundgrupp {{name}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "title": "Ta bort kundgrupp",
+      "description": "Du är på väg att ta bort kundgruppen {{name}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Kundgrupp {{name}} har tagits bort."
+    },
+    "customers": {
+      "alreadyAddedTooltip": "Kunden har redan lagts till i gruppen.",
+      "add": {
+        "successToast_one": "Kunden har lagts till i gruppen.",
+        "successToast_other": "Kunderna lades framgångsrikt till i gruppen.",
+        "list": {
+          "noRecordsMessage": "Skapa en kund först."
+        }
+      },
+      "remove": {
+        "title_one": "Ta bort kund",
+        "title_other": "Ta bort kunder",
+        "description_one": "Du är på väg att ta bort {{count}} kund från kundgruppen. Denna åtgärd kan inte ångras.",
+        "description_other": "Du är på väg att ta bort {{count}} kunder från kundgruppen. Denna åtgärd kan inte ångras."
+      },
+      "list": {
+        "noRecordsMessage": "Den här gruppen har inga kunder."
+      }
+    }
+  },
+  "orders": {
+    "domain": "Beställningar",
+    "claim": "Anspråk",
+    "exchange": "Utbyte",
+    "return": "Återkomst",
+    "cancelWarning": "Du är på väg att annullera ordern {{id}}. Denna åtgärd kan inte ångras.",
+    "orderCanceled": "Ordern avbröts framgångsrikt",
+    "onDateFromSalesChannel": "{{date}} från {{salesChannel}}",
+    "list": {
+      "noRecordsMessage": "Dina beställningar kommer att visas här."
+    },
+    "status": {
+      "not_paid": "Ej betald",
+      "pending": "Avvaktande",
+      "completed": "Färdigställd",
+      "draft": "Utkast",
+      "archived": "Arkiverad",
+      "canceled": "Annullerad",
+      "requires_action": "Kräver åtgärder"
+    },
+    "summary": {
+      "requestReturn": "Begär retur",
+      "allocateItems": "Tilldela föremål",
+      "editOrder": "Redigera order",
+      "editOrderContinue": "Fortsätt redigera ordern",
+      "inventoryKit": "Består av {{count}}x inventarieobjekt",
+      "itemTotal": "Artikel Totalt",
+      "shippingTotal": "Frakt Totalt",
+      "discountTotal": "Rabatt Totalt",
+      "taxTotalIncl": "Skatt Totalt (inklusive)",
+      "itemSubtotal": "Artikel Delsumma",
+      "shippingSubtotal": "Frakt Subtotal",
+      "discountSubtotal": "Rabatt Delsumma",
+      "taxTotal": "Skatt Totalt"
+    },
+    "transfer": {
+      "title": "Överlåtelse av äganderätt",
+      "requestSuccess": "Begäran om överföring av order skickas till: {{email}}.",
+      "currentOwner": "Nuvarande ägare",
+      "newOwner": "Ny ägare",
+      "currentOwnerDescription": "Den kund som för närvarande är relaterad till denna order.",
+      "newOwnerDescription": "Den kund som ordern ska överföras till."
+    },
+    "payment": {
+      "title": "Betalningar",
+      "isReadyToBeCaptured": "Betalning <0/> är redo att fångas.",
+      "totalPaidByCustomer": "Totalt betalt av kunden",
+      "capture": "Ta emot betalning",
+      "capture_short": "Fångst",
+      "refund": "Återbetalning",
+      "markAsPaid": "Markera som betald",
+      "statusLabel": "Betalningsstatus",
+      "statusTitle": "Betalningsstatus",
+      "status": {
+        "notPaid": "Ej betald",
+        "authorized": "Auktoriserad",
+        "partiallyAuthorized": "Delvis auktoriserad",
+        "awaiting": "Avvaktar",
+        "captured": "Tillfångatagen",
+        "partiallyRefunded": "Delvis återbetalda",
+        "partiallyCaptured": "Delvis fångad",
+        "refunded": "Återbetalade",
+        "canceled": "Annullerad",
+        "requiresAction": "Kräver åtgärder"
+      },
+      "capturePayment": "Betalning av {{amount}} kommer att registreras.",
+      "capturePaymentSuccess": "Betalning av {{amount}} framgångsrikt fångad",
+      "markAsPaidPayment": "Betalning av {{amount}} kommer att markeras som betald.",
+      "markAsPaidPaymentSuccess": "Betalning av {{amount}} framgångsrikt markerad som betald",
+      "createRefund": "Skapa återbetalning",
+      "refundPaymentSuccess": "Återbetalning av belopp {{amount}} framgångsrik",
+      "createRefundWrongQuantity": "Kvantiteten ska vara ett tal mellan 1 och {{number}}.",
+      "refundAmount": "Återbetalning {{ amount }}",
+      "paymentLink": "Kopiera betalningslänken för {{ amount }}",
+      "selectPaymentToRefund": "Välj betalning som ska återbetalas"
+    },
+    "edits": {
+      "title": "Redigera order",
+      "confirm": "Bekräfta redigering",
+      "confirmText": "Du är på väg att bekräfta en Order Edit. Denna åtgärd kan inte ångras.",
+      "cancel": "Avbryt redigering",
+      "currentItems": "Kortfristiga poster",
+      "currentItemsDescription": "Justera antalet artiklar eller ta bort dem.",
+      "addItemsDescription": "Du kan lägga till nya artiklar i ordern.",
+      "addItems": "Lägg till artiklar",
+      "amountPaid": "Utbetalt belopp",
+      "newTotal": "Ny total",
+      "differenceDue": "Skillnad på grund av",
+      "create": "Redigera order",
+      "currentTotal": "Nuvarande total",
+      "noteHint": "Lägg till en intern anteckning för redigeringen",
+      "cancelSuccessToast": "Orderredigering avbruten",
+      "createSuccessToast": "Orderredigeringsbegäran skapad",
+      "activeChangeError": "Det finns redan en aktiv orderändring på ordern (retur, reklamation, byte etc.). Vänligen avsluta eller avbryt ändringen innan du redigerar ordern.",
+      "panel": {
+        "title": "Orderändring begärd",
+        "titlePending": "Orderredigering pågår"
+      },
+      "toast": {
+        "canceledSuccessfully": "Orderredigering avbruten",
+        "confirmedSuccessfully": "Orderredigering bekräftad"
+      },
+      "validation": {
+        "quantityLowerThanFulfillment": "Kan inte ange att kvantiteten ska vara mindre än eller lika med uppfylld kvantitet"
+      }
+    },
+    "edit": {
+      "email": {
+        "title": "Redigera e-post",
+        "requestSuccess": "Beställningsmail uppdaterat till {{email}}."
+      },
+      "shippingAddress": {
+        "title": "Ändra leveransadress",
+        "requestSuccess": "Beställningens leveransadress uppdaterad."
+      },
+      "billingAddress": {
+        "title": "Redigera faktureringsadress",
+        "requestSuccess": "Faktureringsadressen för ordern har uppdaterats."
+      }
+    },
+    "returns": {
+      "create": "Skapa avkastning",
+      "confirm": "Bekräfta retur",
+      "confirmText": "Du är på väg att bekräfta en Return. Denna åtgärd kan inte ångras.",
+      "inbound": "Inkommande",
+      "outbound": "Utgående",
+      "sendNotification": "Skicka meddelande",
+      "sendNotificationHint": "Meddela kunden om retur.",
+      "returnTotal": "Avkastning totalt",
+      "inboundTotal": "Inkommande totalt",
+      "refundAmount": "Återbetalningsbelopp",
+      "outstandingAmount": "Utestående belopp",
+      "reason": "Anledning",
+      "reasonHint": "Välj varför kunden vill returnera varor.",
+      "note": "Notera",
+      "noInventoryLevel": "Ingen lagernivå",
+      "noInventoryLevelDesc": "Den valda platsen har inte någon lagernivå för de valda artiklarna. Returen kan begäras men kan inte tas emot förrän en lagernivå har skapats för den valda platsen.",
+      "noteHint": "Du kan skriva fritt om du vill specificera något.",
+      "location": "Plats",
+      "locationHint": "Välj vilken plats du vill returnera försändelserna till.",
+      "inboundShipping": "Returfrakt",
+      "inboundShippingHint": "Välj vilken metod du vill använda.",
+      "returnableQuantityLabel": "Returnerbar kvantitet",
+      "refundableAmountLabel": "Återbetalningsbart belopp",
+      "returnRequestedInfo": "{{requestedItemsCount}}x artiklar retur begärd",
+      "returnReceivedInfo": "{{requestedItemsCount}}x artiklar retur mottagen",
+      "itemReceived": "Inkomna ärenden",
+      "returnRequested": "Retur begärd",
+      "damagedItemReceived": "Skadade föremål mottagna",
+      "damagedItemsReturned": "{{quantity}}x skadade föremål återlämnas",
+      "activeChangeError": "Det pågår en aktiv orderändring på den här ordern. Avsluta eller förkasta ändringen först.",
+      "cancel": {
+        "title": "Avbryt retur",
+        "description": "Är du säker på att du vill avbryta returbegäran?"
+      },
+      "placeholders": {
+        "noReturnShippingOptions": {
+          "title": "Inga alternativ för returfrakt hittades",
+          "hint": "Inga alternativ för returfrakt skapades för platsen. Du kan skapa ett på <LinkComponent>Location & Shipping</LinkComponent>."
+        },
+        "outboundShippingOptions": {
+          "title": "Inga alternativ för utgående frakt hittades",
+          "hint": "Inga alternativ för utgående frakt har skapats för platsen. Du kan skapa ett på <LinkComponent>Location & Shipping</LinkComponent>."
+        }
+      },
+      "receive": {
+        "action": "Ta emot föremål",
+        "receiveItems": "{{ returnType }} {{ id }}",
+        "restockAll": "Fylla på alla artiklar",
+        "itemsLabel": "Inkomna ärenden",
+        "title": "Ta emot artiklar för #{{returnId}}",
+        "sendNotificationHint": "Meddela kunden om mottagen retur.",
+        "inventoryWarning": "Observera att vi automatiskt kommer att justera lagernivåerna baserat på dina uppgifter ovan.",
+        "writeOffInputLabel": "Hur många av föremålen är skadade?",
+        "toast": {
+          "success": "Returen har mottagits framgångsrikt.",
+          "errorLargeValue": "Kvantiteten är större än den begärda artikelkvantiteten.",
+          "errorNegativeValue": "Kvantitet kan inte vara ett negativt värde.",
+          "errorLargeDamagedValue": "Antalet skadade artiklar + antalet icke skadade artiklar överstiger det totala antalet artiklar på returen. Vänligen minska antalet icke skadade artiklar."
+        }
+      },
+      "toast": {
+        "canceledSuccessfully": "Returen avbröts framgångsrikt",
+        "confirmedSuccessfully": "Retur bekräftad framgångsrikt"
+      },
+      "panel": {
+        "title": "Återgång påbörjad",
+        "description": "Det finns en öppen returbegäran som ska slutföras"
+      }
+    },
+    "claims": {
+      "create": "Skapa anspråk",
+      "confirm": "Bekräfta anspråk",
+      "confirmText": "Du är på väg att bekräfta ett anspråk. Denna åtgärd kan inte ångras.",
+      "manage": "Hantera anspråk",
+      "outbound": "Utgående",
+      "outboundItemAdded": "{{itemsCount}}x tillagt genom anspråk",
+      "outboundTotal": "Utgående totalt",
+      "outboundShipping": "Utgående frakt",
+      "outboundShippingHint": "Välj vilken metod du vill använda.",
+      "refundAmount": "Beräknad skillnad",
+      "activeChangeError": "Det finns en aktiv orderändring på den här ordern. Vänligen avsluta eller kassera den tidigare ändringen.",
+      "actions": {
+        "cancelClaim": {
+          "successToast": "Fordran har återkallats framgångsrikt."
+        }
+      },
+      "cancel": {
+        "title": "Avbryt anspråk",
+        "description": "Är du säker på att du vill avbeställa anspråket?"
+      },
+      "tooltips": {
+        "onlyReturnShippingOptions": "Denna lista kommer endast att innehålla alternativ för returfrakt."
+      },
+      "toast": {
+        "canceledSuccessfully": "Reklamation avbruten framgångsrikt",
+        "confirmedSuccessfully": "Reklamation bekräftad framgångsrikt"
+      },
+      "panel": {
+        "title": "Krav initierat",
+        "description": "Det finns en öppen skadeanmälan som ska slutföras"
+      }
+    },
+    "exchanges": {
+      "create": "Skapa utbyte",
+      "manage": "Hantera Exchange",
+      "confirm": "Bekräfta utbyte",
+      "confirmText": "Du är på väg att bekräfta en Exchange. Denna åtgärd kan inte ångras.",
+      "outbound": "Utgående",
+      "outboundItemAdded": "{{itemsCount}}x tillkommer genom utbyte",
+      "outboundTotal": "Utgående totalt",
+      "outboundShipping": "Utgående frakt",
+      "outboundShippingHint": "Välj vilken metod du vill använda.",
+      "refundAmount": "Beräknad skillnad",
+      "activeChangeError": "Det finns en aktiv orderändring på den här ordern. Vänligen avsluta eller kassera den tidigare ändringen.",
+      "actions": {
+        "cancelExchange": {
+          "successToast": "Utbytet har avbrutits framgångsrikt."
+        }
+      },
+      "cancel": {
+        "title": "Avbryt utbyte",
+        "description": "Är du säker på att du vill avbryta utbytet?"
+      },
+      "tooltips": {
+        "onlyReturnShippingOptions": "Denna lista kommer endast att innehålla alternativ för returfrakt."
+      },
+      "toast": {
+        "canceledSuccessfully": "Utbytet avbröts framgångsrikt",
+        "confirmedSuccessfully": "Utbytet bekräftat framgångsrikt"
+      },
+      "panel": {
+        "title": "Utbyte påbörjat",
+        "description": "Det finns en öppen utbytesbegäran som ska slutföras"
+      }
+    },
+    "reservations": {
+      "allocatedLabel": "Tilldelad",
+      "notAllocatedLabel": "Ej fördelat"
+    },
+    "allocateItems": {
+      "action": "Tilldela föremål",
+      "title": "Fördela orderposter",
+      "locationDescription": "Välj vilken plats du vill fördela från.",
+      "itemsToAllocate": "Poster att fördela",
+      "itemsToAllocateDesc": "Välj det antal artiklar som du vill fördela",
+      "search": "Sök objekt",
+      "consistsOf": "Består av {{num}}x inventarieobjekt",
+      "requires": "Kräver {{num}} per variant",
+      "toast": {
+        "created": "Poster framgångsrikt fördelade"
+      },
+      "error": {
+        "quantityNotAllocated": "Det finns ofördelade poster."
+      }
+    },
+    "shipment": {
+      "title": "Markuppfyllelse skickad",
+      "trackingNumber": "Spårningsnummer",
+      "addTracking": "Lägg till spårningsnummer",
+      "sendNotification": "Skicka meddelande",
+      "sendNotificationHint": "Meddela kunden om denna försändelse.",
+      "toastCreated": "Sändning skapad framgångsrikt."
+    },
+    "fulfillment": {
+      "cancelWarning": "Du är på väg att avbryta en leverans. Denna åtgärd kan inte ångras.",
+      "markAsDeliveredWarning": "Du är på väg att markera uppfyllelse som levererad. Denna åtgärd kan inte ångras.",
+      "differentOptionSelected": "Det valda leveransalternativet skiljer sig från det som kunden har valt.",
+      "disabledItemTooltip": "Det leveransalternativ som du har valt tillåter inte leverans av denna artikel",
+      "unfulfilledItems": "Ouppfyllda poster",
+      "statusLabel": "Status för uppfyllande",
+      "statusTitle": "Status för uppfyllande",
+      "fulfillItems": "Uppfylla artiklar",
+      "awaitingFulfillmentBadge": "I väntan på uppfyllelse",
+      "requiresShipping": "Kräver frakt",
+      "number": "Uppfyllelse #{{number}}",
+      "itemsToFulfill": "Poster som ska uppfyllas",
+      "create": "Skapa uppfyllelse",
+      "available": "Tillgänglig",
+      "inStock": "Finns i lager",
+      "markAsShipped": "Markera som skickad",
+      "markAsPickedUp": "Markera som upphämtad",
+      "markAsDelivered": "Markera som levererad",
+      "itemsToFulfillDesc": "Välj artiklar och kvantiteter som ska uppfyllas",
+      "locationDescription": "Välj vilken plats du vill skicka varor från.",
+      "sendNotificationHint": "Meddela kunderna om den skapade fullgörelsen.",
+      "methodDescription": "Välj en annan leveransmetod än den som kunden har valt",
+      "error": {
+        "wrongQuantity": "Endast en artikel är tillgänglig för leverans",
+        "wrongQuantity_other": "Kvantiteten ska vara ett tal mellan 1 och {{number}}.",
+        "noItems": "Inga föremål att uppfylla.",
+        "noShippingOption": "Fraktalternativ krävs",
+        "noLocation": "Plats krävs"
+      },
+      "status": {
+        "notFulfilled": "Inte uppfyllt",
+        "partiallyFulfilled": "Delvis uppfyllt",
+        "fulfilled": "Uppfyllt",
+        "partiallyShipped": "Delvis levererad",
+        "shipped": "Levereras",
+        "delivered": "Levereras",
+        "partiallyDelivered": "Delvis levererad",
+        "partiallyReturned": "Delvis återlämnad",
+        "returned": "Återlämnad",
+        "canceled": "Annullerad",
+        "requiresAction": "Kräver åtgärder"
+      },
+      "toast": {
+        "created": "Uppfyllelse skapad framgångsrikt",
+        "canceled": "Uppfyllelse framgångsrikt avbruten",
+        "fulfillmentShipped": "Det går inte att avbeställa en redan skickad leverans",
+        "fulfillmentDelivered": "Uppfyllelse markerad som levererad framgångsrikt",
+        "fulfillmentPickedUp": "Uppfyllelse markerad som hämtad framgångsrikt"
+      },
+      "trackingLabel": "Spårning",
+      "shippingFromLabel": "Frakt från",
+      "itemsLabel": "Föremål"
+    },
+    "refund": {
+      "title": "Skapa återbetalning",
+      "sendNotificationHint": "Meddela kunderna om den återbetalning som skapats.",
+      "systemPayment": "Systembetalning",
+      "systemPaymentDesc": "En eller flera av dina betalningar är en systembetalning. Var medveten om att Captures och återbetalningar inte hanteras av Medusa för sådana betalningar.",
+      "error": {
+        "amountToLarge": "Kan inte återbetala mer än det ursprungliga orderbeloppet.",
+        "amountNegative": "Återbetalningsbeloppet måste vara ett positivt tal.",
+        "reasonRequired": "Vänligen välj en återbetalningsgrund."
+      }
+    },
+    "customer": {
+      "contactLabel": "Kontakt",
+      "editEmail": "Redigera e-post",
+      "transferOwnership": "Överlåtelse av äganderätt",
+      "editBillingAddress": "Redigera faktureringsadress",
+      "editShippingAddress": "Ändra leveransadress"
+    },
+    "activity": {
+      "header": "Aktivitet",
+      "showMoreActivities_one": "Visa {{count}} mer aktivitet",
+      "showMoreActivities_other": "Visa {{count}} fler aktiviteter",
+      "comment": {
+        "label": "Kommentar",
+        "placeholder": "Lämna en kommentar",
+        "addButtonText": "Lägg till kommentar",
+        "deleteButtonText": "Ta bort kommentar"
+      },
+      "from": "Från",
+      "to": "Till",
+      "events": {
+        "common": {
+          "toReturn": "Att återvända",
+          "toSend": "Att skicka"
+        },
+        "placed": {
+          "title": "Beställning gjord",
+          "fromSalesChannel": "från {{salesChannel}}"
+        },
+        "canceled": {
+          "title": "Beställningen avbruten"
+        },
+        "payment": {
+          "awaiting": "Väntar på betalning",
+          "captured": "Betalning registrerad",
+          "canceled": "Betalning inställd",
+          "refunded": "Återbetalning av betalning"
+        },
+        "fulfillment": {
+          "created": "Föremål som uppfyllts",
+          "canceled": "Uppfyllelse avbruten",
+          "shipped": "Försändelser som skickas",
+          "delivered": "Levererade artiklar",
+          "items_one": "{{count}} objekt",
+          "items_other": "{{count}} föremål"
+        },
+        "return": {
+          "created": "Retur #{{returnId}} begärd",
+          "canceled": "Retur #{{returnId}} avbruten",
+          "received": "Retur #{{returnId}} mottagen",
+          "items_one": "{{count}} varan återlämnad",
+          "items_other": "{{count}} återlämnade föremål"
+        },
+        "note": {
+          "comment": "Kommentar",
+          "byLine": "av {{author}}"
+        },
+        "claim": {
+          "created": "Anspråk #{{claimId}} begärd",
+          "canceled": "Anspråk #{{claimId}} avbröts",
+          "itemsInbound": "{{count}} objekt att returnera",
+          "itemsOutbound": "{{count}} föremål att skicka"
+        },
+        "exchange": {
+          "created": "Exchange #{{exchangeId}} begärd",
+          "canceled": "Utbyte #{{exchangeId}} avbrutet",
+          "itemsInbound": "{{count}} objekt att returnera",
+          "itemsOutbound": "{{count}} föremål att skicka"
+        },
+        "edit": {
+          "requested": "Beställ redigering #{{editId}} begärd",
+          "confirmed": "Beställning redigera #{{editId}} bekräftad"
+        },
+        "transfer": {
+          "requested": "Orderöverföring #{{transferId}} begärd",
+          "confirmed": "Orderöverföring #{{transferId}} bekräftad",
+          "declined": "Orderöverföring #{{transferId}} avböjd"
+        },
+        "update_order": {
+          "shipping_address": "Uppdaterad leveransadress",
+          "billing_address": "Faktureringsadress uppdaterad",
+          "email": "E-post uppdaterad"
+        }
+      }
+    },
+    "fields": {
+      "displayId": "Visa ID",
+      "refundableAmount": "Återbetalningsbart belopp",
+      "returnableQuantity": "Returnerbar kvantitet"
+    }
+  },
+  "draftOrders": {
+    "domain": "Utkast till order",
+    "deleteWarning": "Du är på väg att ta bort orderutkastet {{id}}. Denna åtgärd kan inte ångras.",
+    "paymentLinkLabel": "Betalningslänk",
+    "cartIdLabel": "ID för kundvagn",
+    "markAsPaid": {
+      "label": "Markera som betald",
+      "warningTitle": "Markera som betald",
+      "warningDescription": "Du är på väg att markera dragningsordern som betald. Denna åtgärd kan inte ångras och det kommer inte att vara möjligt att kräva betalning senare."
+    },
+    "status": {
+      "open": "Öppna",
+      "completed": "Färdigställd"
+    },
+    "create": {
+      "createDraftOrder": "Skapa orderutkast",
+      "createDraftOrderHint": "Skapa ett nytt orderutkast för att hantera detaljerna i en order innan den läggs.",
+      "chooseRegionHint": "Välj region",
+      "existingItemsLabel": "Befintliga poster",
+      "existingItemsHint": "Lägg till befintliga produkter i orderutkastet.",
+      "customItemsLabel": "Anpassade artiklar",
+      "customItemsHint": "Lägg till anpassade artiklar i orderutkastet.",
+      "addExistingItemsAction": "Lägg till befintliga artiklar",
+      "addCustomItemAction": "Lägg till anpassad artikel",
+      "noCustomItemsAddedLabel": "Inga anpassade objekt har lagts till ännu",
+      "noExistingItemsAddedLabel": "Inga befintliga artiklar har lagts till ännu",
+      "chooseRegionTooltip": "Välj en region först",
+      "useExistingCustomerLabel": "Använd befintlig kund",
+      "addShippingMethodsAction": "Lägg till leveransmetoder",
+      "unitPriceOverrideLabel": "Åsidosättande av enhetspris",
+      "shippingOptionLabel": "Leveransalternativ",
+      "shippingOptionHint": "Välj leveransalternativ för orderutkastet.",
+      "shippingPriceOverrideLabel": "Åsidosättande av fraktpris",
+      "shippingPriceOverrideHint": "Åsidosätt leveranspriset för orderutkastet.",
+      "sendNotificationLabel": "Skicka meddelande",
+      "sendNotificationHint": "Skicka ett meddelande till kunden när ett orderutkast skapas."
+    },
+    "validation": {
+      "requiredEmailOrCustomer": "E-post eller kund krävs.",
+      "requiredItems": "Minst ett objekt krävs.",
+      "invalidEmail": "E-postadressen måste vara en giltig e-postadress."
+    }
+  },
+  "stockLocations": {
+    "domain": "Platser och frakt",
+    "list": {
+      "description": "Hantera din butiks lagerplatser och leveransalternativ."
+    },
+    "create": {
+      "header": "Skapa lagerplats",
+      "hint": "En lagerplats är en fysisk plats där produkter lagras och skickas från.",
+      "successToast": "Plats {{name}} skapades framgångsrikt."
+    },
+    "edit": {
+      "header": "Redigera lagerplats",
+      "viewInventory": "Visa inventarier",
+      "successToast": "Plats {{name}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort lagerplatsen {{name}}. Denna åtgärd kan inte ångras."
+    },
+    "fulfillmentProviders": {
+      "header": "Leverantörer av fullgörandetjänster",
+      "shippingOptionsTooltip": "Den här rullgardinsmenyn innehåller endast leverantörer som är aktiverade för den här platsen. Lägg till dem på platsen om rullgardinsmenyn är inaktiverad.",
+      "label": "Uppkopplade leverantörer av logistiktjänster",
+      "connectedTo": "Ansluten till {{count}} av {{total}} leverantörer",
+      "noProviders": "Denna lagerplats är inte ansluten till någon leverantör av leveransservice.",
+      "action": "Anslut leverantörer",
+      "successToast": "Leverantörer för lagerplats uppdaterades framgångsrikt."
+    },
+    "fulfillmentSets": {
+      "pickup": {
+        "header": "Pickup"
+      },
+      "shipping": {
+        "header": "Frakt"
+      },
+      "disable": {
+        "confirmation": "Är du säker på att du vill inaktivera {{name}}? Detta tar bort alla associerade servicezoner och leveransalternativ och kan inte ångras.",
+        "pickup": "Pickupen har avaktiverats framgångsrikt.",
+        "shipping": "Frakt har framgångsrikt inaktiverats."
+      },
+      "enable": {
+        "pickup": "Pickupen har aktiverats framgångsrikt.",
+        "shipping": "Frakt har aktiverats framgångsrikt."
+      }
+    },
+    "sidebar": {
+      "header": "Konfiguration för leverans",
+      "shippingProfiles": {
+        "label": "Profiler för sjöfart",
+        "description": "Gruppera produkter efter fraktkrav"
+      }
+    },
+    "salesChannels": {
+      "header": "Försäljningskanaler",
+      "hint": "Hantera de försäljningskanaler som är kopplade till den här platsen.",
+      "label": "Uppkopplade försäljningskanaler",
+      "connectedTo": "Ansluten till {{count}} av {{total}} försäljningskanaler",
+      "noChannels": "Platsen är inte ansluten till några försäljningskanaler.",
+      "action": "Anslut försäljningskanaler",
+      "successToast": "Försäljningskanalerna uppdaterades framgångsrikt."
+    },
+    "pickupOptions": {
+      "edit": {
+        "header": "Redigera Pickup-alternativ"
+      }
+    },
+    "shippingOptions": {
+      "create": {
+        "shipping": {
+          "header": "Skapa leveransalternativ för {{zone}}",
+          "hint": "Skapa ett nytt leveransalternativ för att definiera hur produkter ska levereras från den här platsen.",
+          "label": "Fraktalternativ",
+          "successToast": "Leveransalternativ {{name}} skapades framgångsrikt."
+        },
+        "pickup": {
+          "header": "Skapa upphämtningsalternativ för {{zone}}",
+          "hint": "Skapa ett nytt upphämtningsalternativ för att definiera hur produkter hämtas från den här platsen.",
+          "label": "Alternativ för upphämtning",
+          "successToast": "Pickup-alternativet {{name}} skapades framgångsrikt."
+        },
+        "returns": {
+          "header": "Skapa ett returalternativ för {{zone}}",
+          "hint": "Skapa ett nytt returalternativ för att definiera hur produkter ska returneras till den här platsen.",
+          "label": "Alternativ för retur",
+          "successToast": "Returalternativet {{name}} skapades framgångsrikt."
+        },
+        "tabs": {
+          "details": "Detaljer",
+          "prices": "Priserna"
+        },
+        "action": "Skapa alternativ"
+      },
+      "delete": {
+        "confirmation": "Du är på väg att ta bort leveransalternativet {{name}}. Denna åtgärd kan inte ångras.",
+        "successToast": "Leveransalternativ {{name}} har tagits bort."
+      },
+      "edit": {
+        "header": "Redigera leveransalternativ",
+        "action": "Redigera alternativ",
+        "successToast": "Leveransalternativ {{name}} uppdaterades framgångsrikt."
+      },
+      "pricing": {
+        "action": "Redigera priser"
+      },
+      "conditionalPrices": {
+        "header": "Villkorade priser för {{name}}",
+        "description": "Hantera de villkorade priserna för detta leveransalternativ baserat på varukorgens totala antal artiklar.",
+        "attributes": {
+          "cartItemTotal": "Totalt antal artiklar i kundvagnen"
+        },
+        "summaries": {
+          "range": "Om <0>{{attribute}}</0> ligger mellan <1>{{gte}}</1> och <2>{{lte}}</2>",
+          "greaterThan": "Om <0>{{attribute}}</0> ≥ <1>{{gte}}</1>",
+          "lessThan": "Om <0>{{attribute}}</0> ≤ <1>{{lte}}</1>"
+        },
+        "actions": {
+          "addPrice": "Lägg till pris",
+          "manageConditionalPrices": "Hantera villkorade priser"
+        },
+        "rules": {
+          "amount": "Pris för leveransalternativ",
+          "gte": "Minsta total för varukorgens artiklar",
+          "lte": "Maximal summa för varukorgens artiklar"
+        },
+        "customRules": {
+          "label": "Anpassade regler",
+          "tooltip": "Detta villkorade pris har regler som inte kan hanteras i kontrollpanelen.",
+          "eq": "Totalt antal artiklar i kundvagnen måste vara lika med",
+          "gt": "Summan av varukorgens artiklar måste vara större än",
+          "lt": "Summan av varukorgens artiklar måste vara mindre än"
+        },
+        "errors": {
+          "amountRequired": "Pris för fraktalternativ krävs",
+          "minOrMaxRequired": "Minst en av varukorgens lägsta eller högsta totalsumma måste anges",
+          "minGreaterThanMax": "Lägsta totala antal artiklar i varukorgen måste vara mindre än eller lika med högsta totala antal artiklar i varukorgen",
+          "duplicateAmount": "Priset för fraktalternativet måste vara unikt för varje villkor",
+          "overlappingConditions": "Villkoren måste vara unika för alla prisregler"
+        }
+      },
+      "fields": {
+        "count": {
+          "shipping_one": "{{count}} leveransalternativ",
+          "shipping_other": "{{count}} leveransalternativ",
+          "pickup_one": "{{count}} hämtningsalternativ",
+          "pickup_other": "{{count}} alternativ för upphämtning",
+          "returns_one": "{{count}} returalternativ",
+          "returns_other": "{{count}} returalternativ"
+        },
+        "priceType": {
+          "label": "Typ av pris",
+          "options": {
+            "fixed": {
+              "label": "Fast",
+              "hint": "Priset för fraktalternativet är fast och ändras inte beroende på orderns innehåll."
+            },
+            "calculated": {
+              "label": "Beräknad",
+              "hint": "Priset för fraktalternativet beräknas av leverantören i samband med utcheckningen."
+            }
+          }
+        },
+        "enableInStore": {
+          "label": "Aktivera i butik",
+          "hint": "Om kunderna kan använda detta alternativ i kassan."
+        },
+        "provider": "Leverantör av fullgörandetjänster",
+        "profile": "Profil för sjöfart",
+        "fulfillmentOption": "Alternativ för uppfyllande"
+      }
+    },
+    "serviceZones": {
+      "create": {
+        "headerPickup": "Skapa servicezon för upphämtning från {{location}}.",
+        "headerShipping": "Skapa servicezon för frakt från {{location}}",
+        "action": "Skapa servicezon",
+        "successToast": "Servicezonen {{name}} har skapats."
+      },
+      "edit": {
+        "header": "Redigera servicezon",
+        "successToast": "Servicezonen {{name}} har uppdaterats."
+      },
+      "delete": {
+        "confirmation": "Du är på väg att ta bort servicezonen {{name}}. Denna åtgärd kan inte ångras.",
+        "successToast": "Servicezonen {{name}} har tagits bort."
+      },
+      "manageAreas": {
+        "header": "Förvalta områden för {{name}}.",
+        "action": "Hantera områden",
+        "label": "Områden",
+        "hint": "Välj de geografiska områden som servicezonen täcker.",
+        "successToast": "Områden för {{name}} uppdaterades framgångsrikt."
+      },
+      "fields": {
+        "noRecords": "Det finns inga servicezoner att lägga till leveransalternativ för.",
+        "tip": "En servicezon är en samling geografiska zoner eller områden. Den används för att begränsa tillgängliga leveransalternativ till en definierad uppsättning platser."
+      }
+    }
+  },
+  "shippingProfile": {
+    "domain": "Profiler för sjöfart",
+    "subtitle": "Gruppera produkter med liknande fraktkrav i profiler.",
+    "create": {
+      "header": "Skapa leveransprofil",
+      "hint": "Skapa en ny leveransprofil för att gruppera produkter med liknande fraktkrav.",
+      "successToast": "Leveransprofilen {{name}} har skapats."
+    },
+    "delete": {
+      "title": "Ta bort leveransprofil",
+      "description": "Du är på väg att ta bort leveransprofilen {{name}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Leveransprofilen {{name}} har tagits bort."
+    },
+    "tooltip": {
+      "type": "Ange typ av leveransprofil, t.ex: Tung, Överdimensionerad, Endast frakt, etc."
+    }
+  },
+  "taxRegions": {
+    "domain": "Skatteregioner",
+    "list": {
+      "hint": "Hantera vad du tar betalt av dina kunder när de handlar från olika länder och regioner."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort en skatteregion. Denna åtgärd kan inte ångras.",
+      "successToast": "Skatteregionen har raderats framgångsrikt."
+    },
+    "create": {
+      "header": "Skapa skatteregion",
+      "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett visst land.",
+      "errors": {
+        "rateIsRequired": "Skattesats krävs när du skapar en standardskattesats.",
+        "nameIsRequired": "Namnet krävs när du skapar en standardskattesats."
+      },
+      "successToast": "Skatteregionen har skapats framgångsrikt."
+    },
+    "province": {
+      "header": "Provinser",
+      "create": {
+        "header": "Skapa skatteområde för provins",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss provins."
+      }
+    },
+    "state": {
+      "header": "Delstater",
+      "create": {
+        "header": "Skapa region för statlig skatt",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss stat."
+      }
+    },
+    "stateOrTerritory": {
+      "header": "Stater eller territorier",
+      "create": {
+        "header": "Skapa skatteregion för stat/territorium",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss stat/ett visst territorium."
+      }
+    },
+    "county": {
+      "header": "Län",
+      "create": {
+        "header": "Skapa skatteområde för län",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett visst län."
+      }
+    },
+    "region": {
+      "header": "Regioner",
+      "create": {
+        "header": "Skapa region Taxera region",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss region."
+      }
+    },
+    "department": {
+      "header": "Avdelningar",
+      "create": {
+        "header": "Skapa avdelning skatteregion",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss avdelning."
+      }
+    },
+    "territory": {
+      "header": "Territorier",
+      "create": {
+        "header": "Skapa Territory Tax Region",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett visst område."
+      }
+    },
+    "prefecture": {
+      "header": "Prefekturer",
+      "create": {
+        "header": "Skapa prefektur skatteregion",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en specifik prefektur."
+      }
+    },
+    "district": {
+      "header": "Distrikten",
+      "create": {
+        "header": "Skapa skatteområde för distrikt",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett visst distrikt."
+      }
+    },
+    "governorate": {
+      "header": "Guvernement",
+      "create": {
+        "header": "Skapa skatteregion för guvernörskap",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett visst guvernement."
+      }
+    },
+    "canton": {
+      "header": "Kantoner",
+      "create": {
+        "header": "Skapa Canton skatteregion",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en viss kanton."
+      }
+    },
+    "emirate": {
+      "header": "Förenade Arabemiraten",
+      "create": {
+        "header": "Skapa Emirate Tax Region",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för ett specifikt emirat."
+      }
+    },
+    "sublevel": {
+      "header": "Undernivåer",
+      "create": {
+        "header": "Skapa undernivå skatteregion",
+        "hint": "Skapa en ny skatteregion för att definiera skattesatser för en specifik undernivå."
+      }
+    },
+    "taxOverrides": {
+      "header": "Åsidosätter",
+      "create": {
+        "header": "Skapa åsidosättande",
+        "hint": "Skapa en skattesats som åsidosätter standardskattesatserna för valda villkor."
+      },
+      "edit": {
+        "header": "Redigera åsidosättande",
+        "hint": "Redigera den skattesats som åsidosätter standardskattesatserna för valda villkor."
+      }
+    },
+    "taxRates": {
+      "create": {
+        "header": "Skapa skattesats",
+        "hint": "Skapa en ny skattesats för att definiera skattesatsen för en region.",
+        "successToast": "Skattesatsen har skapats framgångsrikt."
+      },
+      "edit": {
+        "header": "Redigera skattesats",
+        "hint": "Redigera skattesatsen för att definiera skattesatsen för en region.",
+        "successToast": "Skattesatsen uppdaterades framgångsrikt."
+      },
+      "delete": {
+        "confirmation": "Du är på väg att ta bort skattesatsen {{name}}. Denna åtgärd kan inte ångras.",
+        "successToast": "Skattesatsen har tagits bort."
+      }
+    },
+    "fields": {
+      "isCombinable": {
+        "label": "Kombinerbar",
+        "hint": "Om denna skattesats kan kombineras med standardskattesatsen från skatteregionen.",
+        "true": "Kombinerbar",
+        "false": "Inte kombinerbar"
+      },
+      "defaultTaxRate": {
+        "label": "Standardskattesats",
+        "tooltip": "Standardskattesatsen för den här regionen. Ett exempel är standardmomssatsen för ett land eller en region.",
+        "action": "Skapa standardskattesats"
+      },
+      "taxRate": "Skattesats",
+      "taxCode": "Skattekod",
+      "targets": {
+        "label": "Mål",
+        "hint": "Välj de mål som denna skattesats ska gälla för.",
+        "options": {
+          "product": "Produkter",
+          "productCollection": "Produktsamlingar",
+          "productTag": "Produkttaggar",
+          "productType": "Produkttyper",
+          "customerGroup": "Kundgrupper"
+        },
+        "operators": {
+          "in": "i",
+          "on": "på",
+          "and": "och"
+        },
+        "placeholders": {
+          "product": "Sök efter produkter",
+          "productCollection": "Sök efter produktkollektioner",
+          "productTag": "Sök efter produkttaggar",
+          "productType": "Sök efter produkttyper",
+          "customerGroup": "Sök efter kundgrupper"
+        },
+        "tags": {
+          "product": "Produkt",
+          "productCollection": "Produktkollektion",
+          "productTag": "Produktmärkning",
+          "productType": "Produkttyp",
+          "customerGroup": "Kundgrupp"
+        },
+        "modal": {
+          "header": "Lägg till mål"
+        },
+        "values_one": "{{count}} värde",
+        "values_other": "{{count}} värden",
+        "numberOfTargets_one": "{{count}} mål",
+        "numberOfTargets_other": "{{count}} mål",
+        "additionalValues_one": "och {{count}} mer värde",
+        "additionalValues_other": "och {{count}} fler värden",
+        "action": "Lägg till mål"
+      },
+      "sublevels": {
+        "labels": {
+          "province": "Provins",
+          "state": "Stat",
+          "region": "Region",
+          "stateOrTerritory": "Stat/Territorium",
+          "department": "Avdelning",
+          "county": "Län",
+          "territory": "Territorium",
+          "prefecture": "Prefektur",
+          "district": "Distrikt",
+          "governorate": "Guvernörskap",
+          "emirate": "Emirat",
+          "canton": "Kanton",
+          "sublevel": "Kod för undernivå"
+        },
+        "placeholders": {
+          "province": "Välj provins",
+          "state": "Välj stat",
+          "region": "Välj region",
+          "stateOrTerritory": "Välj stat/territorium",
+          "department": "Välj avdelning",
+          "county": "Välj län",
+          "territory": "Välj område",
+          "prefecture": "Välj prefektur",
+          "district": "Välj distrikt",
+          "governorate": "Välj guvernörsämbete",
+          "emirate": "Välj emirat",
+          "canton": "Välj Kanton"
+        },
+        "tooltips": {
+          "sublevel": "Ange ISO 3166-2-koden för skatteregionen på undernivån.",
+          "notPartOfCountry": "{{province}} verkar inte vara en del av {{country}}. Vänligen dubbelkolla om detta är korrekt."
+        },
+        "alert": {
+          "header": "Undernivåregioner är inaktiverade för denna skatteregion",
+          "description": "Regioner på lägre nivåer är som standard inaktiverade för den här regionen. Du kan aktivera dem för att skapa regioner på lägre nivåer som provinser, delstater eller territorier.",
+          "action": "Aktivera regioner på lägre nivåer"
+        }
+      },
+      "noDefaultRate": {
+        "label": "Ingen standardränta",
+        "tooltip": "Den här skatteregionen har ingen standardskattesats. Om det finns en standardskattesats, t.ex. ett lands moms, kan du lägga till den i den här regionen."
+      }
+    }
+  },
+  "promotions": {
+    "domain": "Kampanjer",
+    "sections": {
+      "details": "Kampanjdetaljer"
+    },
+    "tabs": {
+      "template": "Typ",
+      "details": "Detaljer",
+      "campaign": "Kampanj"
+    },
+    "fields": {
+      "type": "Typ",
+      "value_type": "Värde Typ",
+      "value": "Värde",
+      "campaign": "Kampanj",
+      "method": "Metod",
+      "allocation": "Tilldelning",
+      "addCondition": "Lägg till villkor",
+      "clearAll": "Rensa alla",
+      "amount": {
+        "tooltip": "Välj valutakod för att kunna ställa in beloppet"
+      },
+      "conditions": {
+        "rules": {
+          "title": "Vem kan använda denna kod?",
+          "description": "Vilken kund får använda kampanjkoden? Kampanjkoden kan användas av alla kunder om den lämnas orörd."
+        },
+        "target-rules": {
+          "title": "Vilka artiklar kommer kampanjen att tillämpas på?",
+          "description": "Kampanjen kommer att tillämpas på varor som uppfyller följande villkor."
+        },
+        "buy-rules": {
+          "title": "Vad måste finnas i varukorgen för att du ska kunna ta del av kampanjen?",
+          "description": "Om dessa villkor uppfylls aktiverar vi kampanjen på de aktuella artiklarna."
+        }
+      }
+    },
+    "tooltips": {
+      "campaignType": "Valutakoden måste väljas i kampanjen för att en utgiftsbudget ska kunna ställas in."
+    },
+    "errors": {
+      "requiredField": "Obligatoriskt fält",
+      "promotionTabError": "Åtgärda fel i Promotion Tab innan du fortsätter"
+    },
+    "toasts": {
+      "promotionCreateSuccess": "Promotion ({{code}}) skapades framgångsrikt."
+    },
+    "edit": {
+      "title": "Redigera kampanjdetaljer",
+      "rules": {
+        "title": "Redigera användningsvillkor"
+      },
+      "target-rules": {
+        "title": "Redigera villkor för artiklar"
+      },
+      "buy-rules": {
+        "title": "Redigera köpregler"
+      }
+    },
+    "campaign": {
+      "header": "Kampanj",
+      "edit": {
+        "header": "Redigera kampanj",
+        "successToast": "Framgångsrikt uppdaterat kampanjen för marknadsföringen."
+      },
+      "actions": {
+        "goToCampaign": "Gå till kampanjen"
+      }
+    },
+    "campaign_currency": {
+      "tooltip": "Detta är kampanjens valuta. Ändra den från fliken Detaljer."
+    },
+    "form": {
+      "required": "Krävs",
+      "and": "OCH",
+      "selectAttribute": "Välj attribut",
+      "campaign": {
+        "existing": {
+          "title": "Befintlig kampanj",
+          "description": "Lägg till en kampanj i en befintlig kampanj.",
+          "placeholder": {
+            "title": "Inga befintliga kampanjer",
+            "desc": "Du kan skapa en för att spåra flera kampanjer och sätta budgetgränser."
+          }
+        },
+        "new": {
+          "title": "Ny kampanj",
+          "description": "Skapa en ny kampanj för den här kampanjen."
+        },
+        "none": {
+          "title": "Utan kampanj",
+          "description": "Fortsätt utan att koppla ihop promotion med kampanj"
+        }
+      },
+      "status": {
+        "label": "Status",
+        "draft": {
+          "title": "Utkast",
+          "description": "Kunderna kommer inte att kunna använda koden ännu"
+        },
+        "active": {
+          "title": "Aktiv",
+          "description": "Kunderna kommer att kunna använda koden"
+        },
+        "inactive": {
+          "title": "Inaktiv",
+          "description": "Kunderna kommer inte längre att kunna använda koden"
+        }
+      },
+      "method": {
+        "label": "Metod",
+        "code": {
+          "title": "Kampanjkod",
+          "description": "Kunder måste ange denna kod i kassan"
+        },
+        "automatic": {
+          "title": "Automatisk",
+          "description": "Kunderna kommer att se denna kampanj i kassan"
+        }
+      },
+      "max_quantity": {
+        "title": "Maximal kvantitet",
+        "description": "Maximalt antal artiklar som denna kampanj gäller för."
+      },
+      "type": {
+        "standard": {
+          "title": "Standard",
+          "description": "En standardpromotion"
+        },
+        "buyget": {
+          "title": "Köp Get",
+          "description": "Köp X få Y-kampanj"
+        }
+      },
+      "allocation": {
+        "each": {
+          "title": "Varje",
+          "description": "Lägger till värde på varje artikel"
+        },
+        "across": {
+          "title": "Tvärs över",
+          "description": "Tillämpar värde på olika artiklar"
+        }
+      },
+      "code": {
+        "title": "Kod",
+        "description": "Den kod som dina kunder anger i kassan."
+      },
+      "value": {
+        "title": "Kampanjvärde"
+      },
+      "value_type": {
+        "fixed": {
+          "title": "Kampanjvärde",
+          "description": "Det belopp som ska diskonteras. t.ex. 100"
+        },
+        "percentage": {
+          "title": "Kampanjvärde",
+          "description": "Den procentsats som ska dras av från beloppet. t.ex. 8%."
+        }
+      }
+    },
+    "deleteWarning": "Du är på väg att ta bort kampanjen {{code}}. Denna åtgärd kan inte ångras.",
+    "createPromotionTitle": "Skapa kampanj",
+    "type": "Typ av kampanj",
+    "conditions": {
+      "add": "Lägg till villkor",
+      "list": {
+        "noRecordsMessage": "Lägg till ett villkor för att begränsa vilka artiklar som kampanjen gäller för."
+      }
+    }
+  },
+  "campaigns": {
+    "domain": "Kampanjer",
+    "details": "Detaljer om kampanjen",
+    "status": {
+      "active": "Aktiv",
+      "expired": "Utgått",
+      "scheduled": "Planerad"
+    },
+    "delete": {
+      "title": "Är du säker?",
+      "description": "Du är på väg att ta bort kampanjen \"{{name}}\". Denna åtgärd kan inte ångras.",
+      "successToast": "Kampanjen \"{{name}}\" skapades framgångsrikt."
+    },
+    "edit": {
+      "header": "Redigera kampanj",
+      "description": "Redigera detaljerna för kampanjen.",
+      "successToast": "Kampanjen \"{{name}}\" uppdaterades framgångsrikt."
+    },
+    "configuration": {
+      "header": "Konfiguration",
+      "edit": {
+        "header": "Redigera kampanjkonfiguration",
+        "description": "Redigera kampanjens konfiguration.",
+        "successToast": "Uppdateringen av kampanjkonfigurationen har lyckats."
+      }
+    },
+    "create": {
+      "title": "Skapa kampanj",
+      "description": "Skapa en marknadsföringskampanj.",
+      "hint": "Skapa en marknadsföringskampanj.",
+      "header": "Skapa kampanj",
+      "successToast": "Kampanjen \"{{name}}\" skapades framgångsrikt."
+    },
+    "fields": {
+      "name": "Namn",
+      "identifier": "Identifierare",
+      "start_date": "Startdatum",
+      "end_date": "Slutdatum",
+      "total_spend": "Utnyttjad budget",
+      "total_used": "Utnyttjad budget",
+      "budget_limit": "Budgetgräns",
+      "campaign_id": {
+        "hint": "Endast kampanjer med samma valutakod som kampanjen visas i den här listan."
+      }
+    },
+    "budget": {
+      "create": {
+        "hint": "Skapa en budget för kampanjen.",
+        "header": "Kampanjbudget"
+      },
+      "details": "Budget för kampanjen",
+      "fields": {
+        "type": "Typ",
+        "currency": "Valuta",
+        "limit": "Begränsa",
+        "used": "Begagnad"
+      },
+      "type": {
+        "spend": {
+          "title": "Spendera",
+          "description": "Ange en gräns för det totala rabatterade beloppet för alla kampanjer."
+        },
+        "usage": {
+          "title": "Användning",
+          "description": "Sätt en gräns för hur många gånger kampanjen kan användas."
+        }
+      },
+      "edit": {
+        "header": "Redigera kampanjbudget"
+      }
+    },
+    "promotions": {
+      "remove": {
+        "title": "Ta bort marknadsföring från kampanjen",
+        "description": "Du är på väg att ta bort {{count}} kampanj(er) från kampanjen. Denna åtgärd kan inte ångras."
+      },
+      "alreadyAdded": "Denna kampanj har redan lagts till i kampanjen.",
+      "alreadyAddedDiffCampaign": "Denna kampanj har redan lagts till i en annan kampanj ({{name}}).",
+      "currencyMismatch": "Valutan för kampanjen och marknadsföringen stämmer inte överens",
+      "toast": {
+        "success": "Framgångsrikt lagt till {{count}} kampanj(er) till kampanjen"
+      },
+      "add": {
+        "list": {
+          "noRecordsMessage": "Skapa först en kampanj."
+        }
+      },
+      "list": {
+        "noRecordsMessage": "Det finns inga befordringar i kampanjen."
+      }
+    },
+    "deleteCampaignWarning": "Du är på väg att ta bort kampanjen {{name}}. Denna åtgärd kan inte ångras.",
+    "totalSpend": "<0>{{amount}}</0> <1>{{currency}}</1>"
+  },
+  "priceLists": {
+    "domain": "Prislistor",
+    "subtitle": "Skapa försäljning eller åsidosätt priser för specifika villkor.",
+    "delete": {
+      "confirmation": "Du är på väg att ta bort prislistan {{title}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Prislista {{title}} har tagits bort."
+    },
+    "create": {
+      "header": "Skapa prislista",
+      "subheader": "Skapa en ny prislista för att hantera priserna på dina produkter.",
+      "tabs": {
+        "details": "Detaljer",
+        "products": "Produkter",
+        "prices": "Priser"
+      },
+      "successToast": "Prislista {{title}} skapades framgångsrikt.",
+      "products": {
+        "errors": {
+          "noProducts": "Vänligen välj minst en produkt."
+        },
+        "list": {
+          "noRecordsMessage": "Skapa en produkt först."
+        }
+      }
+    },
+    "edit": {
+      "header": "Redigera prislista",
+      "successToast": "Prislistan {{title}} uppdaterades framgångsrikt."
+    },
+    "configuration": {
+      "header": "Konfiguration",
+      "edit": {
+        "header": "Redigera prislistans konfiguration",
+        "description": "Redigera konfigurationen av prislistan.",
+        "successToast": "Prislistans konfiguration har uppdaterats."
+      }
+    },
+    "products": {
+      "header": "Produkter",
+      "actions": {
+        "addProducts": "Lägg till produkter",
+        "editPrices": "Redigera priser"
+      },
+      "delete": {
+        "confirmation_one": "Du är på väg att ta bort priserna för produkten {{count}} i prislistan. Denna åtgärd kan inte ångras.",
+        "confirmation_other": "Du är på väg att ta bort priserna för {{count}}-produkter i prislistan. Denna åtgärd kan inte ångras.",
+        "successToast_one": "Framgångsrikt raderade priser för {{count}}-produkten.",
+        "successToast_other": "Framgångsrikt raderade priser för {{count}}-produkter."
+      },
+      "add": {
+        "successToast": "Priserna har lagts till i prislistan."
+      },
+      "edit": {
+        "successToast": "Priserna uppdaterades framgångsrikt."
+      }
+    },
+    "fields": {
+      "priceOverrides": {
+        "label": "Prisöverskridanden",
+        "header": "Åsidosättande av pris"
+      },
+      "status": {
+        "label": "Status",
+        "options": {
+          "active": "Aktiv",
+          "draft": "Utkast",
+          "expired": "Utgått",
+          "scheduled": "Planerad"
+        }
+      },
+      "type": {
+        "label": "Typ",
+        "hint": "Välj vilken typ av prislista du vill skapa.",
+        "options": {
+          "sale": {
+            "label": "Försäljning",
+            "description": "Reapriser är tillfälliga prisändringar på produkter."
+          },
+          "override": {
+            "label": "Åsidosättande",
+            "description": "Åsidosättningar används vanligtvis för att skapa kundspecifika priser."
+          }
+        }
+      },
+      "startsAt": {
+        "label": "Har prislistan ett startdatum?",
+        "hint": "Schemalägg prislistan för aktivering i framtiden."
+      },
+      "endsAt": {
+        "label": "Har prislistan ett utgångsdatum?",
+        "hint": "Schemalägg prislistan för att avaktivera den i framtiden."
+      },
+      "customerAvailability": {
+        "header": "Välj kundgrupper",
+        "label": "Tillgänglighet för kunder",
+        "hint": "Välj vilka kundgrupper som prislistan ska tillämpas på.",
+        "placeholder": "Sök efter kundgrupper",
+        "attribute": "Kundgrupper"
+      }
+    }
+  },
+  "profile": {
+    "domain": "Profil",
+    "manageYourProfileDetails": "Hantera dina profiluppgifter.",
+    "fields": {
+      "languageLabel": "Språk",
+      "usageInsightsLabel": "Insikter om användning"
+    },
+    "edit": {
+      "header": "Redigera profil",
+      "languageHint": "Det språk som du vill använda i adminpanelen. Detta ändrar inte språket i din butik.",
+      "languagePlaceholder": "Välj språk",
+      "usageInsightsHint": "Dela användningsinsikter och hjälp oss att förbättra Medusa. Du kan läsa mer om vad vi samlar in och hur vi använder det i vår <0>dokumentation</0>."
+    },
+    "toast": {
+      "edit": "Profiländringar sparade"
+    }
+  },
+  "users": {
+    "domain": "Användare",
+    "editUser": "Redigera användare",
+    "inviteUser": "Bjud in användare",
+    "inviteUserHint": "Bjud in en ny användare till din butik.",
+    "sendInvite": "Skicka inbjudan",
+    "pendingInvites": "Avvaktande inbjudningar",
+    "deleteInviteWarning": "Du är på väg att ta bort inbjudan för {{email}}. Denna åtgärd kan inte ångras.",
+    "resendInvite": "Skicka inbjudan på nytt",
+    "copyInviteLink": "Kopiera inbjudningslänken",
+    "expiredOnDate": "Utgått på {{date}}.",
+    "validFromUntil": "Giltig från <0>{{from}}</0> - <1>{{until}}</1>.",
+    "acceptedOnDate": "Accepterad på {{date}}.",
+    "inviteStatus": {
+      "accepted": "Accepterad",
+      "pending": "Avvaktande",
+      "expired": "Utgått"
+    },
+    "roles": {
+      "admin": "Administratör",
+      "developer": "Utvecklare",
+      "member": "Ledamot"
+    },
+    "list": {
+      "empty": {
+        "heading": "Inga användare hittades",
+        "description": "När en användare har bjudits in visas de här."
+      },
+      "filtered": {
+        "heading": "Inga resultat",
+        "description": "Inga användare matchar de aktuella filterkriterierna."
+      }
+    },
+    "deleteUserWarning": "Du är på väg att ta bort användaren {{name}}. Denna åtgärd kan inte ångras.",
+    "deleteUserSuccess": "Användaren {{name}} raderades framgångsrikt",
+    "invite": "Inbjudan"
+  },
+  "store": {
+    "domain": "Butik",
+    "manageYourStoresDetails": "Hantera uppgifter om din butik",
+    "editStore": "Redigera butik",
+    "defaultCurrency": "Standardvaluta",
+    "defaultRegion": "Standardregion",
+    "defaultSalesChannel": "Standardförsäljningskanal",
+    "defaultLocation": "Standardplacering",
+    "swapLinkTemplate": "Mall för byteslänk",
+    "paymentLinkTemplate": "Mall för betalningslänk",
+    "inviteLinkTemplate": "Mall för inbjudningslänk",
+    "currencies": "Valuta",
+    "addCurrencies": "Lägg till valutor",
+    "enableTaxInclusivePricing": "Möjliggör prissättning inklusive skatt",
+    "disableTaxInclusivePricing": "Avaktivera prissättning inklusive skatt",
+    "removeCurrencyWarning_one": "Du är på väg att ta bort valutan {{count}} från din butik. Se till att du har tagit bort alla priser som använder valutan innan du fortsätter.",
+    "removeCurrencyWarning_other": "Du är på väg att ta bort {{count}} valutor från din butik. Se till att du har tagit bort alla priser som använder valutorna innan du fortsätter.",
+    "currencyAlreadyAdded": "Valutan har redan lagts till i din butik.",
+    "edit": {
+      "header": "Redigera butik"
+    },
+    "toast": {
+      "update": "Butiken har uppdaterats framgångsrikt",
+      "currenciesUpdated": "Valutorna uppdaterades framgångsrikt",
+      "currenciesRemoved": "Tog bort valutor från butiken framgångsrikt",
+      "updatedTaxInclusivitySuccessfully": "Uppdatering av prissättning inklusive skatt framgångsrikt"
+    }
+  },
+  "regions": {
+    "domain": "Regioner",
+    "subtitle": "En region är ett område som du säljer produkter i. Det kan omfatta flera länder och har olika skattesatser, leverantörer och valuta.",
+    "createRegion": "Skapa region",
+    "createRegionHint": "Hantera skattesatser och leverantörer för en uppsättning länder.",
+    "addCountries": "Lägg till länder",
+    "editRegion": "Redigera region",
+    "countriesHint": "Lägg till de länder som ingår i denna region.",
+    "deleteRegionWarning": "Du är på väg att ta bort regionen {{name}}. Denna åtgärd kan inte ångras.",
+    "removeCountriesWarning_one": "Du är på väg att ta bort {{count}}-land från regionen. Denna åtgärd kan inte ångras.",
+    "removeCountriesWarning_other": "Du är på väg att ta bort {{count}} länder från regionen. Denna åtgärd kan inte ångras.",
+    "removeCountryWarning": "Du är på väg att ta bort landet {{name}} från regionen. Denna åtgärd kan inte ångras.",
+    "automaticTaxesHint": "När denna funktion är aktiverad beräknas skatterna endast i kassan baserat på leveransadressen.",
+    "taxInclusiveHint": "När detta är aktiverat kommer priserna i regionen att vara inklusive skatt.",
+    "providersHint": " Lägg till vilka betalningsleverantörer som finns i den här regionen.",
+    "shippingOptions": "Fraktalternativ",
+    "deleteShippingOptionWarning": "Du är på väg att ta bort leveransalternativet {{name}}. Denna åtgärd kan inte ångras.",
+    "return": "Återkomst",
+    "outbound": "Utgående",
+    "priceType": "Pris Typ",
+    "flatRate": "Fast pris",
+    "calculated": "Beräknad",
+    "list": {
+      "noRecordsMessage": "Skapa en region för de områden som du säljer i."
+    },
+    "toast": {
+      "delete": "Region raderad framgångsrikt",
+      "edit": "Regionredigering sparad",
+      "create": "Region skapad framgångsrikt",
+      "countries": "Regionens länder uppdaterades framgångsrikt"
+    },
+    "shippingOption": {
+      "createShippingOption": "Skapa leveransalternativ",
+      "createShippingOptionHint": "Skapa ett nytt leveransalternativ för regionen.",
+      "editShippingOption": "Redigera leveransalternativ",
+      "fulfillmentMethod": "Metod för uppfyllande",
+      "type": {
+        "outbound": "Utgående",
+        "outboundHint": "Använd detta om du skapar ett leveransalternativ för att skicka produkter till kunden.",
+        "return": "Återkomst",
+        "returnHint": "Använd detta om du skapar ett fraktalternativ för att kunden ska kunna returnera produkter till dig."
+      },
+      "priceType": {
+        "label": "Pris Typ",
+        "flatRate": "Schablonbelopp",
+        "calculated": "Beräknad"
+      },
+      "availability": {
+        "adminOnly": "Endast administratör",
+        "adminOnlyHint": "När den är aktiverad kommer leveransalternativet endast att vara tillgängligt i adminpanelen och inte i butiken."
+      },
+      "taxInclusiveHint": "När den är aktiverad kommer fraktalternativets pris att inkludera skatt.",
+      "requirements": {
+        "label": "Krav och önskemål",
+        "hint": "Ange kraven för leveransalternativet."
+      }
+    }
+  },
+  "taxes": {
+    "domain": "Skatteregioner",
+    "domainDescription": "Hantera din skatteregion",
+    "countries": {
+      "taxCountriesHint": "Skatteinställningarna gäller för de listade länderna."
+    },
+    "settings": {
+      "editTaxSettings": "Redigera skatteinställningar",
+      "taxProviderLabel": "Skattebetalare",
+      "systemTaxProviderLabel": "Systemskatteleverantör",
+      "calculateTaxesAutomaticallyLabel": "Beräkna skatt automatiskt",
+      "calculateTaxesAutomaticallyHint": "När den är aktiverad beräknas skattesatserna automatiskt och tillämpas på varukorgarna. När den är inaktiverad måste skatterna beräknas manuellt i kassan. Manuella skatter rekommenderas för användning med tredjepartsskatteleverantörer.",
+      "applyTaxesOnGiftCardsLabel": "Tillämpa skatt på presentkort",
+      "applyTaxesOnGiftCardsHint": "När det är aktiverat kommer skatter att tillämpas på presentkort i kassan. I vissa länder kräver skattereglerna att presentkort beläggs med skatt vid köpet.",
+      "defaultTaxRateLabel": "Standardskattesats",
+      "defaultTaxCodeLabel": "Standard skattekod"
+    },
+    "defaultRate": {
+      "sectionTitle": "Standardskattesats"
+    },
+    "taxRate": {
+      "sectionTitle": "Skattesatser",
+      "createTaxRate": "Skapa skattesats",
+      "createTaxRateHint": "Skapa en ny skattesats för regionen.",
+      "deleteRateDescription": "Du är på väg att ta bort skattesatsen {{name}}. Denna åtgärd kan inte ångras.",
+      "editTaxRate": "Redigera skattesats",
+      "editRateAction": "Redigera hastighet",
+      "editOverridesAction": "Redigera åsidosättningar",
+      "editOverridesTitle": "Redigera åsidosättande av skattesats",
+      "editOverridesHint": "Ange åsidosättningar för skattesatsen.",
+      "deleteTaxRateWarning": "Du är på väg att ta bort skattesatsen {{name}}. Denna åtgärd kan inte ångras.",
+      "productOverridesLabel": "Åsidosättande av produkt",
+      "productOverridesHint": "Ange produktåsidosättningar för skattesatsen.",
+      "addProductOverridesAction": "Lägg till produktöverstyrning",
+      "productTypeOverridesLabel": "Åsidosättande av produkttyp",
+      "productTypeOverridesHint": "Ange vilka produkttyper som ska åsidosättas för skattesatsen.",
+      "addProductTypeOverridesAction": "Lägg till åsidosättande av produkttyp",
+      "shippingOptionOverridesLabel": "Leveransalternativ åsidosätter",
+      "shippingOptionOverridesHint": "Ange vilka leveransalternativ som ska åsidosätta skattesatsen.",
+      "addShippingOptionOverridesAction": "Lägg till leveransalternativ som åsidosätter",
+      "productOverridesHeader": "Produkter",
+      "productTypeOverridesHeader": "Produkttyper",
+      "shippingOptionOverridesHeader": "Fraktalternativ"
+    }
+  },
+  "locations": {
+    "domain": "Platser",
+    "editLocation": "Redigera plats",
+    "addSalesChannels": "Lägg till försäljningskanaler",
+    "noLocationsFound": "Inga platser hittades",
+    "selectLocations": "Välj platser som har varan i lager.",
+    "deleteLocationWarning": "Du är på väg att ta bort platsen {{name}}. Denna åtgärd kan inte ångras.",
+    "removeSalesChannelsWarning_one": "Du är på väg att ta bort {{count}} försäljningskanal från platsen.",
+    "removeSalesChannelsWarning_other": "Du är på väg att ta bort {{count}} försäljningskanaler från platsen.",
+    "toast": {
+      "create": "Plats skapad framgångsrikt",
+      "update": "Plats uppdaterad framgångsrikt",
+      "removeChannel": "Försäljningskanal borttagen framgångsrikt"
+    }
+  },
+  "reservations": {
+    "domain": "Bokningar",
+    "subtitle": "Hantera den reserverade kvantiteten för lagerartiklar.",
+    "deleteWarning": "Du är på väg att ta bort en bokning. Denna åtgärd kan inte ångras."
+  },
+  "salesChannels": {
+    "domain": "Försäljningskanaler",
+    "subtitle": "Hantera de online- och offlinekanaler som du säljer produkter på.",
+    "list": {
+      "empty": {
+        "heading": "Inga försäljningskanaler hittades",
+        "description": "När en försäljningskanal har skapats kommer den att visas här."
+      },
+      "filtered": {
+        "heading": "Inga resultat",
+        "description": "Inga försäljningskanaler matchar de aktuella filterkriterierna."
+      }
+    },
+    "createSalesChannel": "Skapa försäljningskanal",
+    "createSalesChannelHint": "Skapa en ny försäljningskanal för att sälja dina produkter på.",
+    "enabledHint": "Ange om försäljningskanalen är aktiverad.",
+    "removeProductsWarning_one": "Du är på väg att ta bort {{count}}-produkten från {{sales_channel}}.",
+    "removeProductsWarning_other": "Du är på väg att ta bort {{count}} produkter från {{sales_channel}}.",
+    "addProducts": "Lägg till produkter",
+    "editSalesChannel": "Redigera försäljningskanal",
+    "productAlreadyAdded": "Produkten har redan lagts till i försäljningskanalen.",
+    "deleteSalesChannelWarning": "Du är på väg att ta bort försäljningskanalen {{name}}. Denna åtgärd kan inte ångras.",
+    "toast": {
+      "create": "Försäljningskanal skapad framgångsrikt",
+      "update": "Försäljningskanalen uppdaterades framgångsrikt",
+      "delete": "Försäljningskanalen raderades framgångsrikt"
+    },
+    "tooltip": {
+      "cannotDeleteDefault": "Det går inte att ta bort standardförsäljningskanalen"
+    },
+    "products": {
+      "list": {
+        "noRecordsMessage": "Det finns inga produkter i försäljningskanalen."
+      },
+      "add": {
+        "list": {
+          "noRecordsMessage": "Skapa en produkt först."
+        }
+      }
+    }
+  },
+  "apiKeyManagement": {
+    "domain": {
+      "publishable": "Publicerbara API-nycklar",
+      "secret": "Hemliga API-nycklar"
+    },
+    "subtitle": {
+      "publishable": "Hantera API-nycklar som används i Storefront för att begränsa omfattningen av förfrågningar till specifika försäljningskanaler.",
+      "secret": "Hantera API-nycklar som används för att autentisera administratörsanvändare i administratörsapplikationer."
+    },
+    "status": {
+      "active": "Aktiv",
+      "revoked": "Återkallad"
+    },
+    "type": {
+      "publishable": "Publicerbar",
+      "secret": "Hemlighet"
+    },
+    "create": {
+      "createPublishableHeader": "Skapa publicerbar API-nyckel",
+      "createPublishableHint": "Skapa en ny publicerbar API-nyckel för att begränsa omfattningen av förfrågningar till specifika försäljningskanaler.",
+      "createSecretHeader": "Skapa hemlig API-nyckel",
+      "createSecretHint": "Skapa en ny hemlig API-nyckel för att få åtkomst till Medusa API som en autentiserad administratörsanvändare.",
+      "secretKeyCreatedHeader": "Hemlig nyckel skapad",
+      "secretKeyCreatedHint": "Din nya hemliga nyckel har genererats. Kopiera och förvara den nu på ett säkert sätt. Det här är enda gången den visas.",
+      "copySecretTokenSuccess": "Hemlig nyckel kopierades till urklipp.",
+      "copySecretTokenFailure": "Misslyckades med att kopiera hemlig nyckel till klippbordet.",
+      "successToast": "API-nyckeln har skapats."
+    },
+    "edit": {
+      "header": "Redigera API-nyckel",
+      "description": "Redigera API-nyckelns titel.",
+      "successToast": "API-nyckeln {{title}} uppdaterades framgångsrikt."
+    },
+    "salesChannels": {
+      "title": "Lägg till försäljningskanaler",
+      "description": "Lägg till de försäljningskanaler som API-nyckeln ska vara begränsad till.",
+      "successToast_one": "Försäljningskanalen {{count}} har lagts till i API-nyckeln.",
+      "successToast_other": "{{count}} försäljningskanaler har lagts till i API-nyckeln.",
+      "alreadyAddedTooltip": "Försäljningskanalen har redan lagts till i API-nyckeln.",
+      "list": {
+        "noRecordsMessage": "Det finns inga försäljningskanaler i den publicerbara API-nyckelns omfattning."
+      }
+    },
+    "delete": {
+      "warning": "Du är på väg att radera API-nyckeln {{title}}. Denna åtgärd kan inte ångras.",
+      "successToast": "API-nyckeln {{title}} har tagits bort."
+    },
+    "revoke": {
+      "warning": "Du är på väg att återkalla API-nyckeln {{title}}. Denna åtgärd kan inte ångras.",
+      "successToast": "API-nyckeln {{title}} har återkallats."
+    },
+    "addSalesChannels": {
+      "list": {
+        "noRecordsMessage": "Skapa först en försäljningskanal."
+      }
+    },
+    "removeSalesChannel": {
+      "warning": "Du är på väg att ta bort försäljningskanalen {{name}} från API-nyckeln. Denna åtgärd kan inte ångras.",
+      "warningBatch_one": "Du är på väg att ta bort {{count}} försäljningskanal från API-nyckeln. Denna åtgärd kan inte ångras.",
+      "warningBatch_other": "Du är på väg att ta bort {{count}} försäljningskanaler från API-nyckeln. Denna åtgärd kan inte ångras.",
+      "successToast": "Försäljningskanalen har tagits bort från API-nyckeln.",
+      "successToastBatch_one": "Försäljningskanalen {{count}} har tagits bort från API-nyckeln.",
+      "successToastBatch_other": "{{count}} försäljningskanaler har framgångsrikt tagits bort från API-nyckeln."
+    },
+    "actions": {
+      "revoke": "Återkalla API-nyckel",
+      "copy": "Kopiera API-nyckel",
+      "copySuccessToast": "API-nyckeln kopierades till urklipp."
+    },
+    "table": {
+      "lastUsedAtHeader": "Senast använt vid",
+      "createdAtHeader": "Återkallad vid"
+    },
+    "fields": {
+      "lastUsedAtLabel": "Senast använt på",
+      "revokedByLabel": "Återkallad av",
+      "revokedAtLabel": "Återkallad vid",
+      "createdByLabel": "Skapad av"
+    }
+  },
+  "returnReasons": {
+    "domain": "Skäl för återlämnande",
+    "subtitle": "Hantera anledningar till returnerade varor.",
+    "calloutHint": "Hantera skälen till att kategorisera returer.",
+    "editReason": "Redigera returorsak",
+    "create": {
+      "header": "Lägg till returorsak",
+      "subtitle": "Ange de vanligaste orsakerna till returer.",
+      "hint": "Skapa en ny returorsak för att kategorisera returer.",
+      "successToast": "Returnera orsak {{label}} skapades framgångsrikt."
+    },
+    "edit": {
+      "header": "Redigera returorsak",
+      "subtitle": "Ändra värdet för returorsaken.",
+      "successToast": "Returnera orsak {{label}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort returorsaken {{label}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Returnera orsak {{label}} har raderats framgångsrikt."
+    },
+    "fields": {
+      "value": {
+        "label": "Värde",
+        "placeholder": "fel_storlek",
+        "tooltip": "Värdet ska vara en unik identifierare för returorsaken."
+      },
+      "label": {
+        "label": "Etikett",
+        "placeholder": "Fel storlek"
+      },
+      "description": {
+        "label": "Beskrivning",
+        "placeholder": "Kunden fick fel storlek"
+      }
+    }
+  },
+  "login": {
+    "forgotPassword": "Har du glömt lösenordet? - <0>Återställ</0>",
+    "title": "Välkommen till Mercurs säljpanel",
+    "hint": "Logga in för att komma åt kontoområdet",
+    "notSellerYet": "Är du inte säljare ännu? - <0>Skapa ett konto</0>"
+  },
+  "register": {
+    "title": "Gå med i Mercurs säljpanel",
+    "hint": "Registrera dig för att börja sälja",
+    "alreadySeller": "Har du redan ett konto? - <0>Logga in</0>"
+  },
+  "invite": {
+    "title": "Välkommen till Mercurs säljpanel",
+    "hint": "Skapa ditt konto nedan",
+    "backToLogin": "Tillbaka till inloggning",
+    "createAccount": "Skapa konto",
+    "alreadyHaveAccount": "Har du redan ett konto? - <0>Logga in</0>",
+    "emailTooltip": "Din e-postadress kan inte ändras. Om du vill använda en annan e-postadress måste du skicka en ny inbjudan.",
+    "invalidInvite": "Inbjudan är ogiltig eller har löpt ut.",
+    "successTitle": "Ditt konto har registrerats",
+    "successHint": "Kom igång med Medusa Admin direkt.",
+    "successAction": "Starta Medusa Admin",
+    "invalidTokenTitle": "Ditt inbjudningstecken är ogiltigt",
+    "invalidTokenHint": "Försök att begära en ny inbjudningslänk.",
+    "passwordMismatch": "Lösenorden stämmer inte överens",
+    "toast": {
+      "accepted": "Inbjudan framgångsrikt accepterad"
+    }
+  },
+  "resetPassword": {
+    "title": "Återställ lösenord",
+    "hint": "Ange din e-postadress nedan, så skickar vi instruktioner om hur du återställer ditt lösenord.",
+    "email": "E-post",
+    "sendResetInstructions": "Skicka instruktioner för återställning",
+    "backToLogin": "<0>Tillbaka till inloggning</0>",
+    "newPasswordHint": "Välj ett nytt lösenord nedan.",
+    "invalidTokenTitle": "Din reset-token är ogiltig",
+    "invalidTokenHint": "Försök att begära en ny återställningslänk.",
+    "expiredTokenTitle": "Din reset-token har löpt ut",
+    "goToResetPassword": "Gå till Återställ lösenord",
+    "resetPassword": "Återställ lösenord",
+    "newPassword": "Nytt lösenord",
+    "repeatNewPassword": "Upprepa nytt lösenord",
+    "tokenExpiresIn": "Token löper ut om <0>{{time}}</0> minuter",
+    "successfulRequestTitle": "Har framgångsrikt skickat ett e-postmeddelande till dig",
+    "successfulRequest": "Vi har skickat ett e-postmeddelande till dig som du kan använda för att återställa ditt lösenord. Kontrollera din skräppostmapp om du inte har fått det efter några minuter.",
+    "successfulResetTitle": "Lösenordsåterställningen lyckades",
+    "successfulReset": "Vänligen logga in på inloggningssidan.",
+    "passwordMismatch": "Lösenorden stämmer inte överens",
+    "invalidLinkTitle": "Din återställningslänk är ogiltig",
+    "invalidLinkHint": "Försök återställa ditt lösenord igen."
+  },
+  "workflowExecutions": {
+    "domain": "Arbetsflöden",
+    "subtitle": "Visa och håll reda på arbetsflödesutföranden i din Medusa-applikation.",
+    "transactionIdLabel": "Transaktions-ID",
+    "workflowIdLabel": "ID för arbetsflöde",
+    "progressLabel": "Framsteg",
+    "stepsCompletedLabel_one": "{{completed}} av {{count}} steg",
+    "stepsCompletedLabel_other": "{{completed}} av {{count}} steg",
+    "list": {
+      "noRecordsMessage": "Inga arbetsflöden har exekverats ännu."
+    },
+    "history": {
+      "sectionTitle": "Historia",
+      "runningState": "Kör...",
+      "awaitingState": "Avvaktar",
+      "failedState": "Misslyckades",
+      "skippedState": "Hoppade över",
+      "skippedFailureState": "Utelämnad (misslyckande)",
+      "definitionLabel": "Definition",
+      "outputLabel": "Utgång",
+      "compensateInputLabel": "Kompensera inmatning",
+      "revertedLabel": "Reverserad",
+      "errorLabel": "Fel"
+    },
+    "state": {
+      "done": "Klar",
+      "failed": "Misslyckades",
+      "reverted": "Reverserad",
+      "invoking": "Påkallande",
+      "compensating": "Kompensering",
+      "notStarted": "Ej påbörjat"
+    },
+    "transaction": {
+      "state": {
+        "waitingToCompensate": "Väntar på att kompensera"
+      }
+    },
+    "step": {
+      "state": {
+        "skipped": "Utelämnad",
+        "skippedFailure": "Utelämnad (misslyckande)",
+        "dormant": "Vilande",
+        "timeout": "Tidsgräns"
+      }
+    }
+  },
+  "productTypes": {
+    "domain": "Produkttyper",
+    "subtitle": "Organisera dina produkter i olika typer.",
+    "create": {
+      "header": "Skapa produkttyp",
+      "hint": "Skapa en ny produkttyp för att kategorisera dina produkter.",
+      "successToast": "Produkttyp {{value}} har skapats."
+    },
+    "edit": {
+      "header": "Redigera produkttyp",
+      "successToast": "Produkttyp {{value}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort produkttypen {{value}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Produkttyp {{value}} har tagits bort."
+    },
+    "fields": {
+      "value": "Värde"
+    }
+  },
+  "productTags": {
+    "domain": "Produkt Taggar",
+    "create": {
+      "header": "Skapa produkttagg",
+      "subtitle": "Skapa en ny produkttagg för att kategorisera dina produkter.",
+      "successToast": "Produkttaggen {{value}} skapades framgångsrikt."
+    },
+    "edit": {
+      "header": "Redigera produkttagg",
+      "subtitle": "Redigera värdet för produkttaggen.",
+      "successToast": "Produkttaggen {{value}} uppdaterades framgångsrikt."
+    },
+    "delete": {
+      "confirmation": "Du är på väg att ta bort produkttaggen {{value}}. Denna åtgärd kan inte ångras.",
+      "successToast": "Produkttaggen {{value}} har tagits bort."
+    },
+    "fields": {
+      "value": "Värde"
+    }
+  },
+  "notifications": {
+    "domain": "Meddelanden",
+    "emptyState": {
+      "title": "Inga meddelanden",
+      "description": "Du har inga meddelanden just nu, men när du har det kommer de att finnas här."
+    },
+    "accessibility": {
+      "description": "meddelanden om Medusa-aktiviteter kommer att listas här."
+    }
+  },
+  "errors": {
+    "serverError": "Serverfel - Försök igen senare.",
+    "invalidCredentials": "Fel e-post eller lösenord"
+  },
+  "statuses": {
+    "scheduled": "Planerad",
+    "expired": "Utgått",
+    "active": "Aktiv",
+    "inactive": "Inaktiv",
+    "draft": "Utkast",
+    "enabled": "Aktiverad",
+    "disabled": "Inaktiverad"
+  },
+  "labels": {
+    "productVariant": "Produktvariant",
+    "prices": "Priser",
+    "available": "Tillgänglig",
+    "inStock": "Finns i lager",
+    "added": "Tillagd",
+    "removed": "Borttagen",
+    "from": "Från",
+    "to": "Till",
+    "beaware": "Var medveten om",
+    "loading": "Lastning"
+  },
+  "fields": {
+    "amount": "Belopp",
+    "refundAmount": "Återbetalningsbelopp",
+    "name": "Namn",
+    "default": "Standard",
+    "lastName": "Efternamn",
+    "firstName": "Förnamn",
+    "title": "Titel",
+    "customTitle": "Anpassad titel",
+    "manageInventory": "Hantera inventarier",
+    "inventoryKit": "Har inventariekit",
+    "inventoryItems": "Varulager",
+    "inventoryItem": "Inventariepost",
+    "requiredQuantity": "Erforderlig kvantitet",
+    "description": "Beskrivning",
+    "email": "E-post",
+    "password": "Lösenord",
+    "repeatPassword": "Upprepa lösenord",
+    "confirmPassword": "Bekräfta lösenord",
+    "newPassword": "Nytt lösenord",
+    "repeatNewPassword": "Upprepa nytt lösenord",
+    "categories": "Kategorier",
+    "shippingMethod": "Leveransmetod",
+    "configurations": "Konfigurationer",
+    "conditions": "Villkor",
+    "category": "Kategori",
+    "collection": "Samling",
+    "discountable": "Rabatterbara",
+    "handle": "Handtag",
+    "subtitle": "Undertitel",
+    "by": "Av",
+    "item": "Föremål",
+    "qty": "antal",
+    "limit": "Begränsa",
+    "tags": "Etiketter",
+    "type": "Typ",
+    "reason": "Anledning",
+    "none": "ingen",
+    "all": "alla",
+    "search": "Sök",
+    "percentage": "Procentuell andel",
+    "sales_channels": "Försäljningskanaler",
+    "customer_groups": "Kundgrupper",
+    "product_tags": "Produkt Taggar",
+    "product_types": "Produkttyper",
+    "product_collections": "Produktkollektioner",
+    "status": "Status",
+    "code": "Kod",
+    "value": "Värde",
+    "disabled": "Inaktiverad",
+    "dynamic": "Dynamisk",
+    "normal": "Normal",
+    "years": "År",
+    "months": "Månader",
+    "days": "Dagar",
+    "hours": "Timmar",
+    "minutes": "Protokoll",
+    "totalRedemptions": "Summa inlösen",
+    "countries": "Länder",
+    "paymentProviders": "Betalningsleverantörer",
+    "refundReason": "Orsak till återbetalning",
+    "fulfillmentProviders": "Leverantörer av fullgörandetjänster",
+    "fulfillmentProvider": "Leverantör av uppfyllande",
+    "providers": "Leverantörer",
+    "availability": "Tillgänglighet",
+    "inventory": "Inventarieförteckning",
+    "optional": "Valfritt",
+    "note": "Notera",
+    "automaticTaxes": "Automatisk beskattning",
+    "taxInclusivePricing": "Prissättning inklusive skatt",
+    "currency": "Valuta",
+    "address": "Adress",
+    "address2": "Lägenhet, svit etc.",
+    "city": "Stad",
+    "postalCode": "Postnummer",
+    "country": "Land",
+    "state": "Stat",
+    "province": "Provins",
+    "company": "Företag",
+    "phone": "Telefon",
+    "metadata": "Metadata",
+    "selectCountry": "Välj land",
+    "products": "Produkter",
+    "variants": "Varianter",
+    "orders": "Beställningar",
+    "account": "Konto",
+    "total": "Order Totalt",
+    "paidTotal": "Totalt fångade",
+    "totalExclTax": "Totalt exkl. skatt",
+    "subtotal": "Delsumma",
+    "shipping": "Frakt",
+    "outboundShipping": "Utgående sjöfart",
+    "returnShipping": "Returfrakt",
+    "tax": "Skatt",
+    "created": "Skapad",
+    "key": "Nyckel",
+    "customer": "Kund",
+    "date": "Datum",
+    "order": "Beställning",
+    "fulfillment": "Uppfyllande",
+    "provider": "Leverantör",
+    "payment": "Betalning",
+    "items": "Föremål",
+    "salesChannel": "Försäljningskanal",
+    "region": "Region",
+    "discount": "Rabatt",
+    "role": "Roll",
+    "sent": "Skickad",
+    "salesChannels": "Försäljningskanaler",
+    "product": "Produkt",
+    "createdAt": "Skapad",
+    "updatedAt": "Uppdaterad",
+    "revokedAt": "Återkallad vid",
+    "true": "Sant",
+    "false": "Falsk",
+    "giftCard": "Presentkort",
+    "tag": "Tagg",
+    "dateIssued": "Datum för utfärdande",
+    "issuedDate": "Datum för utfärdande",
+    "expiryDate": "Utgångsdatum",
+    "price": "Pris",
+    "priceTemplate": "Pris {{regionOrCurrency}}__.",
+    "currentPriceTemplate": "Aktuellt pris {{regionOrCurrency}}",
+    "stockTemplate": "Lagerplats {{stockLocation}}",
+    "height": "Höjd",
+    "width": "Bredd",
+    "length": "Längd",
+    "weight": "Vikt",
+    "midCode": "MID-kod",
+    "hsCode": "HS-nummer",
+    "ean": "EAN",
+    "upc": "UPC",
+    "inventoryQuantity": "Lagerkvantitet",
+    "barcode": "Streckkod",
+    "countryOfOrigin": "Ursprungsland",
+    "material": "Material",
+    "thumbnail": "Miniatyrbild",
+    "sku": "SKU",
+    "managedInventory": "Hanterade inventarier",
+    "allowBackorder": "Tillåt restorder",
+    "inStock": "Finns i lager",
+    "location": "Plats",
+    "quantity": "Kvantitet",
+    "variant": "Variant",
+    "id": "ID",
+    "parent": "Förälder",
+    "minSubtotal": "Min. Delsumma",
+    "maxSubtotal": "Max. Delsumma",
+    "shippingProfile": "Profil för sjöfart",
+    "summary": "Sammanfattning",
+    "details": "Detaljer",
+    "label": "Etikett",
+    "rate": "Pris",
+    "requiresShipping": "Kräver frakt",
+    "unitPrice": "Pris per enhet",
+    "startDate": "Startdatum",
+    "endDate": "Slutdatum",
+    "draft": "Utkast",
+    "values": "Värden"
+  },
+  "dateTime": {
+    "years_one": "År",
+    "years_other": "År",
+    "months_one": "Månad",
+    "months_other": "Månader",
+    "weeks_one": "Veckan",
+    "weeks_other": "Veckor",
+    "days_one": "Dag",
+    "days_other": "Dagar",
+    "hours_one": "Timme",
+    "hours_other": "Timmar",
+    "minutes_one": "Minut",
+    "minutes_other": "Protokoll",
+    "seconds_one": "Andra",
+    "seconds_other": "Sekunder"
+  }
+}
