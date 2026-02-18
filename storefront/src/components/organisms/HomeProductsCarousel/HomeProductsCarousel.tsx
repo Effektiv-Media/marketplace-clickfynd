@@ -53,6 +53,7 @@ export const HomeProductsCarousel = async ({
                       )
                     })
               }
+              className="min-w-[220px] sm:min-w-[240px] lg:min-w-[250px]"
             />
           )
         )}
