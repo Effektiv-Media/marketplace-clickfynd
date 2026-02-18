@@ -75,6 +75,7 @@ const ProductsListing = ({ locale }: { locale: string }) => {
                     })
                     return p.id === hit.objectID && Boolean(cheapestPrice) && p
                   })}
+                  className="min-w-[220px] sm:min-w-[240px] lg:min-w-[250px]"
                 />
               ))}
             />

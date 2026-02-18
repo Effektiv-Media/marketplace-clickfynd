@@ -141,15 +141,21 @@ export default {
   plugins: [
     plugin(function ({ addUtilities }) {
       addUtilities({
-        '.scrollbar-hide': {
+        ".scrollbar-hide": {
           /* Firefox */
-          'scrollbar-width': 'none',
+          "scrollbar-width": "none",
           /* Safari and Chrome */
-          '&::-webkit-scrollbar': {
-            display: 'none'
-          }
-        }
+          "&::-webkit-scrollbar": {
+            display: "none",
+          },
+        },
+        ".line-clamp-2": {
+          display: "-webkit-box",
+          "-webkit-line-clamp": "2",
+          "-webkit-box-orient": "vertical",
+          overflow: "hidden",
+        },
       })
-    })
+    }),
   ],
 } satisfies Config

@@ -27,14 +27,26 @@ export const ProductCard = ({
 
   const productName = String(product.title || "Product")
 
+  const hasDiscount =
+    cheapestPrice?.calculated_price &&
+    cheapestPrice?.original_price &&
+    cheapestPrice?.calculated_price !== cheapestPrice?.original_price
+
   return (
     <div
       className={cn(
-        "relative group border rounded-sm flex flex-col justify-between p-1 w-full lg:w-[calc(25%-1rem)] min-w-[250px]",
+        "relative group border rounded-sm flex flex-col justify-between p-1 w-full h-full",
         className
       )}
     >
       <div className="relative w-full h-full bg-primary aspect-square">
+        {hasDiscount ? (
+          <div className="absolute left-2 top-2 z-10">
+            <span className="inline-flex items-center rounded-full bg-warning text-warning-on-primary px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide">
+              Deal
+            </span>
+          </div>
+        ) : null}
         <LocalizedClientLink
           href={`/products/${product.handle}`}
           aria-label={`View ${productName}`}
@@ -49,7 +61,7 @@ export const ProductCard = ({
                 alt={`${productName} image`}
                 width={100}
                 height={100}
-                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                sizes="(min-width: 1536px) 14vw, (min-width: 1280px) 16vw, (min-width: 1024px) 20vw, (min-width: 768px) 25vw, (min-width: 640px) 33vw, 50vw"
                 className="object-cover aspect-square w-full object-center h-full lg:group-hover:-mt-14 transition-all duration-300 rounded-xs"
               />
             ) : (
@@ -60,7 +72,7 @@ export const ProductCard = ({
                 alt={`${productName} image placeholder`}
                 width={100}
                 height={100}
-                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                sizes="(min-width: 1536px) 14vw, (min-width: 1280px) 16vw, (min-width: 1024px) 20vw, (min-width: 768px) 25vw, (min-width: 640px) 33vw, 50vw"
               />
             )}
           </div>
@@ -80,9 +92,11 @@ export const ProductCard = ({
         aria-label={`Go to ${productName} page`}
         title={`Go to ${productName} page`}
       >
-        <div className="flex justify-between p-4">
+        <div className="flex justify-between p-2 sm:p-3">
           <div className="w-full">
-            <h3 className="heading-sm truncate">{product.title}</h3>
+            <h3 className="heading-sm line-clamp-2 min-h-[2.5rem]">
+              {product.title}
+            </h3>
             <div className="flex items-center gap-2 mt-2">
               <p className="font-medium">{cheapestPrice?.calculated_price}</p>
               {cheapestPrice?.calculated_price !==

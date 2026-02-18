@@ -47,9 +47,7 @@ export const ProductListing = async ({
       <div className="grid grid-cols-1 md:grid-cols-4 mt-6 gap-4">
         {showSidebar && <ProductSidebar />}
         <section className={showSidebar ? "col-span-3" : "col-span-4"}>
-          <div className="flex flex-wrap gap-4">
-            <ProductsList products={products} />
-          </div>
+          <ProductsList products={products} />
           <ProductsPagination pages={pages} />
         </section>
       </div>
